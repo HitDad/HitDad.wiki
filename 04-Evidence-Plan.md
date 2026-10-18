@@ -6,151 +6,186 @@
 
 ## 4.1. Mục tiêu và phương pháp
 
-Nhóm dự kiến xây dựng Google Form để thu thập bằng chứng cho ba giả định
-ưu tiên: **A1 — mức độ chấp nhận của thành viên**, **A2 — nguyên nhân
-thời gian chờ tại sân** và **A5 — khả năng xác nhận thanh toán tự động**.
+Nhóm tập trung nghiên cứu ba giả định ưu tiên:
 
-Khảo sát tìm hiểu trải nghiệm tổ chức trận đấu trong ba tháng gần đây,
-ý định sử dụng và đánh giá các tính năng dự kiến. Với những nội dung
-không thể xác nhận bằng khảo sát, nhóm sẽ bổ sung quan sát hoặc thử nghiệm.
+- **A1:** Thành viên chấp nhận sử dụng công cụ ngoài Messenger và tự thực hiện
+  các tác vụ thuộc vai trò của mình, không cần nhắc nhiều lần.
+- **A2:** Thời gian chờ tại sân đáng kể và chủ yếu do chia đội/phân công thủ môn.
+- **A5:** Có thể xác nhận thanh toán tự động vào tài khoản cá nhân của chủ kèo.
 
-### Đối tượng và cấu trúc biểu mẫu
+Nhóm lựa chọn ba nguồn bằng chứng:
 
-Form được thiết kế phân nhánh theo vai trò:
+| Phương pháp | Mục đích |
+|---|---|
+| Khảo sát Google Form | Tìm hiểu trải nghiệm, ý định sử dụng và đánh giá tính năng |
+| Phân tích pilot web | Đối chiếu hành vi và dữ liệu vận hành đã được ghi nhận |
+| Quan sát/thử nghiệm bổ sung | Trả lời những nội dung khảo sát và dữ liệu pilot chưa xác nhận được |
 
-- **Người chơi:** hỏi về phản hồi lịch, công cụ hiện tại, ý định sử dụng,
-  chia đội theo Tier và thanh toán.
-- **Người vừa chơi vừa tổ chức/thu tiền:** hỏi thêm về chốt quân số,
-  tính tiền và theo dõi thanh toán.
-- **Người không tham gia đá bóng:** đánh giá độ dễ hiểu và tính hợp lý
-  của concept; kết quả chỉ dùng tham khảo, không đại diện người dùng mục tiêu.
+Phân biệt lời kể, ý định, dữ liệu hệ thống và quan sát trực tiếp.
+Khảo sát đánh giá tính năng không tự chứng minh hiệu quả sử dụng thực tế.
 
-Nhóm dự kiến kết hợp câu hỏi lựa chọn, thang đồng ý 1–5,
-chọn tối đa 3 tính năng ưu tiên và câu hỏi mở. Form không thu email;
-dữ liệu dùng cho học tập và được ẩn danh khi trình bày.
+## 4.2. Thiết kế Google Form
 
-## 4.2. A1 — Mức độ chấp nhận của thành viên
+### Đối tượng và cách tuyển
 
-**Giả định:** Thành viên chấp nhận sử dụng công cụ ngoài Messenger
-để thực hiện các tác vụ thuộc vai trò của mình mà không cần nhắc nhiều lần.
+Tiếp cận người chơi và người thường tổ chức/thu tiền qua kênh sinh viên
+và CLB. Đây là mẫu thuận tiện; cần ghi lại kênh phát form và không mặc định
+mọi người trả lời đều thuộc CLB CSE HitDad.
 
-**Vì sao quan trọng:** Nếu thành viên không sử dụng, chủ kèo vẫn phải
-tổng hợp và nhập hộ, làm giảm lợi ích của ứng dụng.
+Form phân nhánh theo vai trò trong ba tháng gần đây:
 
-**Cơ sở ban đầu:** Nhóm nhận thấy CLB đang điều phối qua group chat,
-nhưng chưa rõ mức bất tiện và mức sẵn sàng chuyển sang công cụ riêng.
+- **Người chơi:** phản hồi lịch, công cụ hiện tại, ý định dùng lịch/vote,
+  chia đội và thanh toán.
+- **Người vừa chơi vừa tổ chức:** hỏi thêm về chốt quân số, tính tiền
+  và theo dõi thanh toán.
+- **Người không chơi bóng:** đánh giá concept; phân tích riêng,
+  không dùng thay cho nhu cầu của người dùng mục tiêu.
 
-**Câu hỏi nghiên cứu:** Người dùng có nhu cầu tập trung thông tin trận đấu,
-sẵn sàng dùng lịch/vote và coi lời nhắc là hữu ích không?
+### Cấu trúc câu hỏi
 
-**Nội dung dự kiến đưa vào form:**
-- Số lần bỏ lỡ hoặc quên phản hồi lịch vì thông tin bị trôi.
-- Khó khăn khi chốt danh sách và công cụ CLB đang sử dụng.
-- Mức hữu ích của khu vực riêng hiển thị trận sắp tới và người tham gia.
-- Tần suất người chơi dự định dùng lịch/vote.
-- Giá trị của thông báo và các tính năng được ưu tiên.
-- Ý kiến mở về bất tiện và nhu cầu chưa được đáp ứng.
+Sử dụng câu lựa chọn, thang đồng ý 1–5, lựa chọn tối đa 3 tính năng
+và câu hỏi mở. Không thu email; dữ liệu được ẩn danh khi trình bày.
 
-**Đối tượng:** Người chơi và người tổ chức; đánh giá của người không
-chơi bóng được phân tích riêng.
+## 4.3. A1 — Mức độ chấp nhận của thành viên
 
-**Cách đánh giá bằng chứng:**
-- **Ủng hộ sơ bộ:** người dùng mục tiêu ghi nhận bất tiện và thể hiện
-  ý định sử dụng tích cực.
-- **Phản bác sơ bộ:** công cụ hiện tại đáp ứng đủ nhu cầu hoặc ý định
-  sử dụng thấp.
-- **Chưa đủ kết luận:** phản hồi trung lập, trái chiều hoặc chỉ có
-  ý định mà chưa có hành vi thực tế.
+**Tầm quan trọng:** Nếu thành viên không sử dụng, chủ kèo vẫn phải nhập hộ
+và nhắc thủ công, làm giảm giá trị của sản phẩm.
 
-Khảo sát chưa xác nhận việc tự thao tác, số lần nhắc hay khả năng duy trì
-sử dụng. Nhóm cần bổ sung log/quan sát và tìm hiểu riêng mức sẵn sàng cài app.
+**Bằng chứng nền:** Mô tả ban đầu về quy trình điều phối qua group chat
+và web pilot có thể cung cấp dữ liệu để đối chiếu.
 
-## 4.3. A2 — Nguyên nhân thời gian chờ tại sân
+**Điều chưa rõ:** Mức bất tiện hiện tại, ý định dùng công cụ riêng,
+hành vi tự thao tác, số lần nhắc và mức sẵn sàng cài app.
 
-**Giả định:** Thời gian chờ tại sân đáng kể và chủ yếu do chia đội,
-phân công thủ môn thay vì chờ người đến muộn.
+**Câu hỏi nghiên cứu:** Thành viên có nhu cầu và thực sự sử dụng công cụ riêng
+để theo dõi trận, phản hồi tham gia và thanh toán không?
 
-**Vì sao quan trọng:** Đây là cơ sở cho giá trị tiết kiệm thời gian
+### Nội dung khảo sát
+
+- Người chơi, B2–B6: bỏ lỡ lịch, khó chốt danh sách, công cụ đang dùng,
+  giá trị của khu vực thông tin riêng và tần suất dự định dùng lịch/vote.
+- Người tổ chức, B2–B5: thông tin trôi, khó chốt quân số,
+  khu vực thông tin riêng và lời nhắc.
+- F13, G14: tính năng được chọn và ý kiến mở.
+- Nhóm không chơi bóng: đánh giá concept và ý định giả định,
+  chỉ dùng tham khảo.
+
+### Phân tích pilot và bổ sung
+
+Kiểm tra dữ liệu nào xác định được thành viên tự thao tác, admin nhập hộ,
+thời gian phản hồi và số lần nhắc. Nếu chưa có, bổ sung ghi nhận ở các session sau.
+Chỉ đo tự điểm danh nếu quy trình giao tác vụ đó cho thành viên.
+
+Tìm hiểu riêng việc chấp nhận mở link và cài app; hai hành vi không tương đương.
+
+### Tiêu chí đánh giá
+
+- **Ủng hộ sơ bộ qua khảo sát:** ghi nhận bất tiện và ý định sử dụng tích cực.
+- **Ủng hộ A1 bằng hành vi:** hướng tới trên 85% người đủ điều kiện tự hoàn thành
+  tác vụ đúng hạn, tối đa một lần nhắc và duy trì qua nhiều session.
+- **Phản bác:** tỷ lệ tự thao tác thấp, giảm dần hoặc phụ thuộc nhập hộ.
+- **Chưa rõ:** chỉ có ý định, thiếu nguồn xác định tự thao tác/số lần nhắc
+  hoặc dữ liệu chưa đủ để đánh giá duy trì sử dụng.
+
+Tính từng tác vụ theo mẫu số phù hợp; không dùng tổng thành viên CLB
+làm mẫu số cho mọi tỷ lệ.
+
+## 4.4. A2 — Nguyên nhân thời gian chờ tại sân
+
+**Tầm quan trọng:** Giả định này quyết định giá trị tiết kiệm thời gian
 và mức ưu tiên của tính năng chia đội.
 
-**Cơ sở ban đầu:** Mốc 15–20 phút là ước tính của nhóm, chưa có số đo
-để xác định thời lượng và nguyên nhân chính.
+**Bằng chứng nền:** Mốc 15–20 phút là ước tính ban đầu,
+chưa phải thời gian đã được đo nhất quán.
 
-**Câu hỏi nghiên cứu:** Biến động quân số và cách chia đội gây bất tiện
-thế nào? Người dùng có chấp nhận chia đội theo Tier và điều chỉnh thủ công không?
+**Điều chưa rõ:** Bao nhiêu thời gian dành cho chờ người, khởi động,
+chia đội và phân công thủ môn.
 
-**Nội dung dự kiến đưa vào form:**
-- Các tình huống quên vote, không vote nhưng đến, đã vote nhưng vắng
-  hoặc thay đổi sát giờ.
-- Đánh giá khả năng hỗ trợ chia đội cân bằng của Tier.
-- Nhu cầu xem Tier và hiểu tiêu chí đánh giá.
-- Mức chấp nhận việc chủ kèo điều chỉnh đội thủ công.
-- Lo ngại về độ chính xác, minh bạch, thiên vị và cảm giác bị đánh giá.
-- Ý kiến mở về khó khăn tại sân.
+**Câu hỏi nghiên cứu:** Chia đội có phải nguyên nhân chính gây chờ,
+và chuẩn bị đội hình trước có giúp trận bắt đầu sớm hơn không?
 
-**Đối tượng:** Người chơi và người tổ chức.
+### Nội dung khảo sát
 
-**Cách đánh giá bằng chứng:**
-- **Ủng hộ nghiên cứu tiếp:** phản hồi cho thấy khó khăn về quân số,
-  chia đội và nhu cầu cải thiện.
-- **Gợi ý điều chỉnh:** người dùng lo ngại Tier hoặc ưu tiên giải quyết
-  việc đến muộn hơn chia đội.
-- **Chưa đủ kết luận A2:** đánh giá về Tier không xác định được
-  thời gian chờ và nguyên nhân chính.
+- B3 ở hai nhánh: biến động giữa đăng ký và thực tế tham gia.
+- Người chơi, C7–C10; người tổ chức, C6, C7, C9:
+  đánh giá Tier, minh bạch, quyền điều chỉnh và các lo ngại.
+- G14: tình huống bất tiện được kể lại.
 
-Để kiểm chứng A2, nhóm dự kiến quan sát thời điểm bắt đầu giờ thuê,
-đủ người, chốt đội hình và bóng lăn; ghi các hoạt động chồng lấn và
-so sánh cách chia đội hiện tại với phương án chuẩn bị trước.
+Các câu này hỗ trợ hiểu bối cảnh và mức chấp nhận phương án,
+không trực tiếp đo thời gian hoặc xác định nguyên nhân.
 
-A2 được ủng hộ nếu chia đội chiếm phần lớn thời gian chờ đáng kể;
-bị phản bác nếu chủ yếu chờ người hoặc việc chia đội nhanh không cải thiện
-thời điểm bắt đầu. Thiếu quan sát thì ghi chưa đủ kết luận.
+### Quan sát bổ sung
 
-## 4.4. A5 — Khả năng xác nhận thanh toán tự động
+Ghi thời điểm bắt đầu giờ thuê, đủ người, hoàn tất đội hình/thủ môn
+và bóng lăn. Ghi hoạt động chồng lấn và biến động quân số.
 
-**Giả định:** Có thể tích hợp dịch vụ xác nhận giao dịch vào tài khoản
-cá nhân của chủ kèo để tự động cập nhật công nợ.
+So sánh cách chia đội hiện tại với phương án chuẩn bị trước;
+ghi rõ khác biệt bối cảnh giữa các trận để tránh quy mọi thay đổi
+cho tính năng chia đội.
 
-**Vì sao quan trọng:** Kết quả quyết định mức tự động hóa,
-luồng thanh toán và công việc tích hợp.
+### Tiêu chí đánh giá
 
-**Cơ sở ban đầu:** Nhóm nhận thấy quy trình đối soát thủ công có thể gây
-bất tiện, nhưng chưa xác nhận nhu cầu cụ thể và điều kiện tích hợp.
+- **Ủng hộ:** thời gian chờ đáng kể và chia đội chiếm phần lớn;
+  chuẩn bị trước giúp giảm thời gian từ đủ người đến bóng lăn.
+- **Phản bác:** chủ yếu chờ người đến muộn, thời gian chờ vốn ngắn
+  hoặc chia trước không cải thiện rõ.
+- **Chưa rõ:** chỉ có ý kiến về Tier, quá ít quan sát
+  hoặc không tách được các hoạt động chồng lấn.
 
-**Câu hỏi nghiên cứu:** Người dùng có cần chia tiền, VietQR và theo dõi
-trạng thái thanh toán không? Phương án xác nhận tự động có khả thi không?
+“Bóng lăn sau 3 phút” là mục tiêu cần kiểm tra, chưa phải kết quả đã xác nhận.
 
-**Nội dung dự kiến đưa vào form:**
-- Bất tiện khi danh sách vote khác số người thực tế có mặt.
-- Thời gian chủ kèo dành cho tính tiền và theo dõi thanh toán.
-- Giá trị kỳ vọng của tính tiền theo danh sách điểm danh.
-- Nhu cầu xem tổng tiền, số người chia và khoản mỗi người cần đóng.
-- Mức tiện lợi của VietQR và theo dõi đã trả/chưa trả.
-- Ưu tiên tính năng và ý kiến mở về thanh toán.
+## 4.5. A5 — Khả năng xác nhận thanh toán tự động
 
-**Đối tượng:** Người tổ chức trả lời phần công việc sau trận;
-cả người chơi và người tổ chức đánh giá minh bạch và VietQR.
+**Tầm quan trọng:** Kết quả quyết định mức tự động hóa,
+luồng thanh toán và phạm vi tích hợp.
 
-**Cách đánh giá bằng chứng:**
-- Khảo sát tích cực hỗ trợ **nhu cầu**, chưa xác nhận tính khả thi A5.
-- Nếu người dùng ít gặp bất tiện, cần xem lại giá trị và mức ưu tiên.
-- Chỉ có đánh giá tính năng thì A5 vẫn chưa đủ kết luận.
+**Bằng chứng nền:** Dữ liệu về chi phí/trạng thái thanh toán trong pilot
+có thể hỗ trợ đối chiếu, nhưng cần xác định nguồn cập nhật.
 
-Nhóm dự kiến nghiên cứu tài liệu payOS hoặc dịch vụ phù hợp về tài khoản,
-ngân hàng, chi phí và điều khoản; sau đó thử nghiệm giao dịch có kiểm soát.
+**Điều chưa rõ:** Điều kiện tài khoản cá nhân, ngân hàng hỗ trợ,
+chi phí, điều khoản và độ chính xác/độ trễ của xác nhận giao dịch.
 
-A5 được ủng hộ khi tài khoản phù hợp được hỗ trợ và giao dịch được xác nhận
-đúng trong thời gian chấp nhận được. Nếu không khả thi, chuyển sang
-VietQR/thông tin chuyển khoản và chủ kèo xác nhận thủ công.
+**Câu hỏi nghiên cứu:** Có thể nhận xác nhận giao dịch chính xác,
+đủ nhanh và phù hợp tài khoản của chủ kèo không?
 
-## 4.5. Nguyên tắc phân tích
+### Nội dung khảo sát
 
-- Phân tích riêng từng vai trò và báo số đếm, mẫu số theo từng câu.
-- Không gộp trực tiếp câu hỏi khác cách diễn đạt hoặc thang trả lời.
-- Phân biệt lời kể quá khứ, ý định tương lai và hành vi quan sát được.
-- Ghi nhận phản hồi trung lập, trái chiều và các lo ngại.
-- Không xem nhiều lượt chọn tính năng là bằng chứng đủ để đưa vào MVP.
-- Khảo sát hỗ trợ đánh giá ban đầu; quan sát và thử nghiệm bổ sung
-  được dùng để kiểm chứng những phần còn thiếu của A1, A2 và A5.
-- Báo cáo kết quả tại User / Market Research và đưa ra quyết định tại
-  Evidence Evaluation & Product Decisions.
+- Người tổ chức, D10A–D10D: bất tiện và thời gian xử lý công việc sau trận.
+- E11–E12: minh bạch khoản đóng và mức tiện lợi của VietQR.
+- F13, G14: tính năng được chọn và ý kiến mở.
+
+Khảo sát đánh giá nhu cầu, không kiểm chứng webhook hoặc khả năng tích hợp.
+
+### Phân tích pilot và thử nghiệm kỹ thuật
+
+Đối chiếu trạng thái thanh toán với nguồn xác nhận:
+thành viên tự báo, admin xác nhận hay webhook.
+
+Kiểm tra tài liệu, điều kiện tài khoản, ngân hàng, chi phí và điều khoản
+của payOS hoặc dịch vụ phù hợp. Nếu chưa đủ dữ liệu,
+dự kiến thử tối thiểu 10 giao dịch giá trị nhỏ từ 3 ngân hàng,
+ghi thông tin đối chiếu, độ trễ và kết quả cập nhật.
+Chỉ dùng tài khoản chủ kèo khi có sự đồng ý.
+
+### Tiêu chí đánh giá
+
+- **Ủng hộ:** tài khoản phù hợp được hỗ trợ; giao dịch thử được xác nhận đúng,
+  hướng tới khoảng 1 phút; chi phí và điều khoản phù hợp.
+- **Phản bác:** không đáp ứng điều kiện hoặc nhiều giao dịch thiếu/sai/trễ.
+- **Chưa rõ:** chỉ có khảo sát, trạng thái “đã trả”, sandbox hoặc mẫu thử quá ít.
+
+Nếu không khả thi, dùng VietQR/thông tin chuyển khoản và chủ kèo xác nhận.
+Xác nhận giao dịch tự động chưa chứng minh giảm số lần nhắc tiền.
+
+## 4.6. Nguyên tắc báo cáo
+
+- Báo số đếm/mẫu số theo từng vai trò và câu hỏi.
+- Thang 1–5: trình bày đồng ý, trung lập và không đồng ý.
+- Không gộp trực tiếp các câu khác cách diễn đạt hoặc thang trả lời.
+- Ghi cả phản hồi trái chiều, dữ liệu thiếu và thiên lệch tuyển mẫu.
+- Kiểm tra câu chọn tối đa 3; nếu có phản hồi vượt giới hạn,
+  báo riêng và không coi lượt chọn là thứ hạng ưu tiên chắc chắn.
+- Phân biệt dữ liệu pilot hồi cứu với phép đo bổ sung được lập kế hoạch trước.
+- Các ngưỡng nêu trên là tiêu chí nội bộ dự kiến, không phải yêu cầu của ASS1;
+  không áp ngược như tiêu chí đã đặt trước dữ liệu cũ.
+- Ghi rõ ngày và thay đổi của kế hoạch; không chỉnh tiêu chí chỉ để phù hợp kết quả.
