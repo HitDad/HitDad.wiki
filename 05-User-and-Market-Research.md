@@ -1,11 +1,248 @@
 # Tên nội dung: User and Market Research
 
 - **Người phụ trách:** Nguyễn Tăng Vũ
-- **Trạng thái:** Đang soạn
+- **Trạng thái:** Bản nháp - chờ review
 - **Issue liên quan:** [Gói B — Issue #2](https://github.com/HitDad/HitDad/issues/2)
 
-## Nội dung
-Đang cập nhật.
+## 5.1. Phạm vi và phương pháp
 
-## Nguồn và bằng chứng
-Đang cập nhật.
+Nhóm phân tích **23 phản hồi**, được ghi nhận từ **07/10/2026 đến
+17/10/2026 lúc 09:23:31**, gồm:
+
+| Vai trò | Số phản hồi | Phạm vi sử dụng |
+|---|---:|---|
+| Chủ yếu là người chơi | 10 | Trải nghiệm và nhu cầu của người chơi |
+| Vừa chơi vừa tổ chức/thu tiền | 6 | Trải nghiệm và nhu cầu của người tổ chức |
+| Không tham gia đá bóng | 7 | Đánh giá concept, phân tích riêng |
+| **Tổng** | **23** | **16 người có trải nghiệm chơi/tổ chức gần đây** |
+
+Khảo sát được phân nhánh theo vai trò trong ba tháng gần đây.
+Theo mô tả tuyển mẫu của nhóm, form được chia sẻ qua kênh sinh viên
+và tiếp cận CLB; đây là mẫu thuận tiện, không đại diện toàn bộ thị trường.
+
+Không mặc định 16 người chơi/người tổ chức đều thuộc CLB CSE HitDad.
+Dữ liệu khảo sát phản ánh lời kể, cảm nhận và ý định, chưa phải hành vi trên app.
+
+## 5.2. Theo dõi lịch và chốt quân số
+
+### Người chơi — n = 10
+
+- **9/10** cho biết CLB đang dùng Messenger/Zalo;
+  **1/10** dùng ghi chú/danh sách thủ công.
+- **8/10** kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi **1–2 lần**
+  trong ba tháng gần đây; **2/10** chưa từng.
+- Khó khăn lớn nhất khi chốt danh sách:
+
+| Tình huống | Số người chọn |
+|---|---:|
+| Đã vote nhưng không đến | 6/10 |
+| Thành viên quên vote | 2/10 |
+| Không vote nhưng vẫn đến | 1/10 |
+| CLB ít gặp các tình huống trên | 1/10 |
+
+### Người tổ chức — n = 6
+
+- **6/6** đồng ý thông tin lịch/poll có thể bị trôi.
+- **5/6** đồng ý biến động phản hồi và người tham gia gây khó chốt quân số;
+  **1/6** trung lập.
+
+**Diễn giải:** Kết quả ghi nhận bất tiện với group chat và sự khác biệt
+giữa đăng ký với có mặt. Tuy nhiên, đây là tự báo cáo, chưa đo số sự kiện
+hoặc tác động thực tế bằng log.
+
+## 5.3. Ý định sử dụng và nhu cầu thông tin
+
+| Nội dung | Người chơi | Người tổ chức |
+|---|---:|---:|
+| Đồng ý khu vực riêng hiển thị trận sắp tới hữu ích | 8/10 | 4/6 |
+| Trung lập về khu vực thông tin riêng | 2/10 | 2/6 |
+| Đồng ý thông báo trận mới/nhắc vote hữu ích | Không hỏi bằng cùng thang | 6/6 |
+
+Tần suất người chơi dự định dùng lịch/vote:
+
+| Tần suất | Số người |
+|---|---:|
+| Với mọi trận | 3/10 |
+| Với hầu hết các trận | 5/10 |
+| Chỉ một số trận | 1/10 |
+| Hiếm khi | 1/10 |
+
+**Diễn giải:** 8/10 người chơi thể hiện ý định dùng với hầu hết hoặc mọi trận.
+Đây là tín hiệu tích cực cho A1, nhưng chưa chứng minh họ tự thao tác,
+không cần nhắc hoặc sẵn sàng cài app.
+
+## 5.4. Chia đội theo Tier
+
+| Nội dung | Người chơi: đồng ý / trung lập / không đồng ý | Người tổ chức: đồng ý / trung lập / không đồng ý |
+|---|---|---|
+| Tier có thể giúp chia đội cân bằng hơn | 6 / 3 / 1 | 3 / 1 / 2 |
+| Muốn xem Tier và hiểu cách xác định | 7 / 2 / 1 | 4 / 2 / 0 |
+| Chấp nhận chủ kèo điều chỉnh đội thủ công | 6 / 3 / 1 | 4 / 1 / 1 |
+
+Lo ngại chính của 10 người chơi:
+- 3 người: tiêu chí Tier thiếu minh bạch.
+- 1 người: Tier không phản ánh đúng trình độ.
+- 1 người: thành viên có thể cảm thấy bị đánh giá.
+- 4 người: không có lo ngại đáng kể.
+- 1 người: ý kiến khác liên quan trải nghiệm với người Tier thấp hơn.
+
+Một người tổ chức nêu lo ngại admin tự xếp Tier thiên vị.
+Đây là phản ánh cần tìm hiểu thêm, chưa phải sự việc đã được xác minh.
+
+**Diễn giải:** Tier nhận được sự đồng tình nhưng chưa thống nhất,
+đặc biệt ở người tổ chức. Minh bạch tiêu chí và khả năng điều chỉnh
+là những yêu cầu cần xem xét. Khảo sát chưa chứng minh đội hình thực tế
+công bằng hoặc tiết kiệm thời gian tại sân.
+
+## 5.5. Chi phí và thanh toán
+
+### Công việc của người tổ chức — n = 6
+
+| Nội dung | Đồng ý | Trung lập | Không đồng ý |
+|---|---:|---:|---:|
+| Danh sách vote khác số có mặt gây bất tiện khi chia tiền | 5 | 1 | 0 |
+| Tự tính tiền theo danh sách điểm danh giúp giảm thao tác | 4 | 1 | 1 |
+| Theo dõi đã trả/chưa trả giúp giảm công kiểm tra, nhắc tiền | 6 | 0 | 0 |
+
+Thời gian tự báo cáo cho việc xác định người có mặt, tính tiền
+và theo dõi thanh toán:
+
+| Khoảng thời gian | Số người tổ chức |
+|---|---:|
+| 5–10 phút | 2/6 |
+| 11–20 phút | 3/6 |
+| Trên 20 phút | 1/6 |
+
+Đây là thời gian của một nhóm công việc sau trận,
+không phải số phút đo riêng việc nhắc nợ hoặc thời gian tới khi thu đủ tiền.
+
+### Minh bạch và VietQR
+
+| Nội dung | Người chơi đồng ý | Người tổ chức đồng ý | Tổng đồng ý |
+|---|---:|---:|---:|
+| Xem rõ tổng tiền, số người chia và khoản phải trả | 8/10 | 5/6 | 13/16 |
+| VietQR có sẵn đúng số tiền là tiện lợi | 8/10 | 5/6 | 13/16 |
+
+Với minh bạch chi phí, tổng cộng 2 người trung lập và 1 không đồng ý.
+Với VietQR, 1 người trung lập và 2 không đồng ý.
+
+**Diễn giải:** Kết quả hỗ trợ nhu cầu minh bạch và theo dõi thanh toán.
+Sự đồng thuận với tự tính tiền thấp hơn theo dõi trạng thái, nên không
+đồng nhất mọi hình thức tự động hóa. Khảo sát chưa chứng minh thu tiền nhanh hơn
+hoặc khả thi xác nhận tự động qua webhook.
+
+## 5.6. Lượt chọn tính năng và phản hồi mở
+
+### Lượt chọn của 16 người chơi/người tổ chức
+
+| Tính năng | Lượt chọn |
+|---|---:|
+| Thông báo trận mới/nhắc chưa vote | 14/16 |
+| Tự động tính và chia tiền sân | 10/16 |
+| Điểm danh người có mặt | 8/16 |
+| Tạo QR thanh toán | 8/16 |
+| Theo dõi đã trả/chưa trả | 7/16 |
+| Vote nhanh | 6/16 |
+| Xem lịch và thông tin trận | 6/16 |
+| Widget màn hình chính | 6/16 |
+| Chia đội theo Tier | 5/16 |
+| Xem kết quả và độ cân bằng | 4/16 |
+
+**Giới hạn quan trọng:** Có **9/16 phản hồi chọn quá 3 tính năng**,
+trái hướng dẫn của câu hỏi. Bảng trên mô tả tất cả lượt chọn,
+không phải thứ hạng “top 3” hợp lệ.
+
+Trong 7 phản hồi tuân thủ giới hạn, thông báo được chọn 6/7;
+vote nhanh và tự tính tiền cùng 3/7. Mẫu này quá nhỏ và đã loại nhiều phản hồi,
+nên chỉ dùng kiểm tra bổ sung, không thay thế toàn bộ phân tích.
+
+### Ý kiến mở
+
+Các chủ đề có thể khai thác tiếp:
+- Thành viên đăng ký nhưng không đến; có đề xuất áp dụng hình phạt.
+- Lo ngại xếp Tier thiên vị hoặc làm mất lòng thành viên.
+- Đề xuất danh sách chờ/khách vãng lai từ người không chơi bóng.
+
+Đây là gợi ý, chưa phải yêu cầu đã xác nhận.
+Một số ý kiến mang tính đùa hoặc chưa rõ nghĩa cần được làm rõ,
+không diễn giải thành nhu cầu sản phẩm chắc chắn.
+
+## 5.7. Đánh giá concept của người không chơi bóng — n = 7
+
+| Nội dung | Đồng ý | Trung lập | Không đồng ý |
+|---|---:|---:|---:|
+| Hiểu vấn đề ứng dụng giải quyết | 4 | 3 | 0 |
+| Tách tác vụ khỏi group chat là hợp lý | 3 | 2 | 2 |
+| Sẵn sàng dùng nếu tham gia CLB tương tự | 2 | 5 | 0 |
+
+Kết quả cho thấy concept chưa tạo đồng thuận hoàn toàn.
+Tuy nhiên, nhóm này không có trải nghiệm mục tiêu tương ứng,
+nên không dùng để kết luận mức chấp nhận của thành viên CLB.
+
+## 5.8. Nghiên cứu pilot web
+
+### Bối cảnh và dữ liệu
+
+Theo bản kiểm kê của nhóm, pilot tại CLB **CSE PunchDad** gồm **4 trận**,
+với 30 tài khoản: 1 admin và 29 thành viên; 27/29 thành viên đã có Tier.
+
+Nhóm chọn trận **14/09/2026, 18:30–20:30** để phân tích vì có dữ liệu
+đăng ký, điểm danh, chia đội, chi phí và thanh toán. Đây là phân tích hồi cứu
+một trận, chưa đại diện toàn bộ pilot.
+
+### Kết quả trận minh họa
+
+| Nội dung | Ghi nhận |
+|---|---|
+| Đăng ký và có mặt | 15 người đăng ký, 14 có mặt, 1 vắng chưa rõ lý do |
+| Báo vắng | 4 người |
+| Khách | 4 người; tổng cộng 18 người thi đấu |
+| Chia đội | Tổng điểm Tier ba đội: 19, 19, 18 |
+| Chi phí | 400.000 đồng / 18 người ≈ 22.222 đồng/người |
+| Thanh toán | Ghi nhận 15 khoản qua VietQR và 3 khoản tiền mặt |
+
+### Phát hiện và giới hạn
+
+- **14/15 người đăng ký có mặt**, nhưng chưa biết ai tự vote hay được nhập hộ.
+- Khách chiếm **4/18**, cho thấy cần xem xét luồng ghi nhận khách và tính tiền.
+- Điểm đội gần nhau chưa chứng minh công bằng hoặc tiết kiệm thời gian.
+- Danh sách đội hình mới có 14 người khác nhau do lặp thủ môn;
+  cần đối chiếu với tổng 18 người.
+- Có Tier khác danh sách gốc; cần làm rõ lịch sử điều chỉnh.
+- Thiếu timestamp và nguồn xác nhận thanh toán, nên chưa kết luận thu tiền
+  nhanh hơn hoặc cập nhật tự động.
+- Cần xác nhận quy tắc làm tròn khoản đóng và bổ sung link evidence ẩn danh.
+
+### Liên hệ giả định
+
+| Giả định | Bằng chứng còn thiếu |
+|---|---|
+| A1 — Chấp nhận sử dụng | Tự thao tác, nhập hộ, số lần nhắc và duy trì qua nhiều trận |
+| A2 — Nguyên nhân thời gian chờ | Mốc thời gian và hoạt động tại sân |
+| A5 — Xác nhận thanh toán tự động | Log webhook, nguồn cập nhật và đối chiếu giao dịch |
+
+Pilot cung cấp dữ liệu vận hành ban đầu, nhưng chưa đủ xác nhận A1, A2 và A5.
+
+## 5.9. Tổng hợp findings theo giả định
+
+| Mã | Phát hiện | Liên quan và giới hạn |
+|---|---|---|
+| FIND01 | 8/10 người chơi từng lỡ/quên phản hồi 1–2 lần; 6/6 người tổ chức ghi nhận thông tin trôi | Hỗ trợ bối cảnh của A1; là lời kể |
+| FIND02 | 8/10 người chơi dự định dùng lịch/vote với hầu hết hoặc mọi trận | Tín hiệu ý định cho A1; chưa có hành vi |
+| FIND03 | 6/10 người chơi chọn “vote nhưng không đến” là khó khăn lớn nhất | Cần tìm hiểu biến động quân số; chưa xác định nguyên nhân thời gian chờ A2 |
+| FIND04 | Tier nhận ý kiến khác nhau; minh bạch và điều chỉnh là vấn đề cần xét | Hỗ trợ thiết kế chia đội; không kiểm chứng A2 |
+| FIND05 | 6/6 người tổ chức đánh giá theo dõi thanh toán hữu ích; 13/16 đánh giá VietQR tiện | Hỗ trợ nhu cầu thanh toán; không xác nhận kỹ thuật A5 |
+| FIND06 | 4/6 người tổ chức tự báo công việc sau trận mất từ 11 phút trở lên | Không phải thời gian đo riêng thu tiền hoặc nhắc nợ |
+| FIND07 | 9/16 người dùng mục tiêu chọn quá 3 tính năng | Giới hạn độ tin cậy của phân tích ưu tiên |
+
+**Trạng thái bằng chứng:**
+- **A1:** Có tín hiệu tích cực về nhu cầu và ý định; chưa đủ xác nhận tự sử dụng.
+- **A2:** Chưa có số đo trực tiếp về thời gian và nguyên nhân.
+- **A5:** Có nhu cầu liên quan, chưa có bằng chứng kỹ thuật trong bộ khảo sát.
+
+Các quyết định sản phẩm chính thức được ghi tại
+Evidence Evaluation & Product Decisions.
+
+## Nguồn
+
+- Biểu mẫu khảo sát: [link.](https://docs.google.com/forms/d/156W0eNePpj9ySMyq7op0R5h41ZngfAHkuuAT4jatQaY/edit)
