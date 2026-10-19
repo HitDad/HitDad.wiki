@@ -183,7 +183,7 @@ nên không dùng để kết luận mức chấp nhận của thành viên CLB.
 
 ### Bối cảnh và dữ liệu
 
-Theo bản kiểm kê của nhóm, pilot tại CLB **CSE PunchDad** gồm **5 trận**,
+Theo bản kiểm kê của nhóm, pilot tại CLB **CSE HidDad** gồm **5 trận**,
 với 30 tài khoản: 1 admin và 29 thành viên; 27/29 thành viên đã có Tier.
 
 Nhóm chọn trận **14/09/2026, 18:30–20:30** để phân tích vì có dữ liệu
