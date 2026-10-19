@@ -9,7 +9,7 @@
 Nhóm sử dụng:
 - **Khảo sát 23 phản hồi:** 10 người chơi, 6 người vừa chơi vừa tổ chức
   và 7 người không chơi bóng, thu thập từ 07–17/10/2026.
-- **Pilot web:** bản kiểm kê ghi nhận 4 trận, phân tích chi tiết
+- **Pilot web:** bản kiểm kê ghi nhận 5 trận, phân tích chi tiết
   trận 14/09/2026.
 
 Khảo sát chủ yếu phản ánh lời kể, ý kiến và ý định. Nhóm không chơi bóng
