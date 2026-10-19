@@ -2,9 +2,11 @@
 
 [Impact–Effort Matrix](09-Impact-Effort-Matrix) · [MVP Scope](10-MVP-Scope) · [User Stories](11-User-Stories) · [Critical User Flows](12-Critical-User-Flows) · [Project Plan](13-Project-Plan)
 
+[Danh mục và định nghĩa E1–E7](14-Evidence-Register) · [Truy vết tới stories và issues](11-User-Stories)
+
 ### 9.1. Căn cứ và phương pháp ưu tiên
 
-Phạm vi mobile dựa trên bằng chứng E1–E7 và quyết định tại Mục 7 của TV1. [Khảo sát](https://docs.google.com/spreadsheets/d/1yScsi_xZYHFhodyNv95qw-Btmjvi7PikFpsOrkJTxho/edit?gid=1050089734#gid=1050089734) được đối chiếu ngày 18/10/2026, gồm **23 phản hồi: 10 người chơi, 6 người tổ chức, 7 người không chơi bóng**. Trong mẫu, 8/10 người chơi từng bỏ lỡ lịch, 6/6 người tổ chức cần theo dõi tiền và 13/16 người thuộc nhóm mục tiêu thấy QR thuận tiện. E1/E2 hỗ trợ lịch và attendance; E4/E5 hỗ trợ chia tiền và theo dõi; E6 hỗ trợ QR; E7 hỗ trợ minh bạch Tier và chỉnh đội. Quyền riêng tư Tier là quyết định thiết kế của TV1.
+Phạm vi mobile dựa trên bằng chứng E1–E7 và quyết định tại Mục 7 của TV1. [Dữ liệu khảo sát ẩn danh](15-Survey-Anonymized-Data) được đối chiếu ngày 18/10/2026, gồm **23 phản hồi: 10 người chơi, 6 người tổ chức, 7 người không chơi bóng**. Trong mẫu, 8/10 người chơi từng bỏ lỡ lịch, 6/6 người tổ chức cần theo dõi tiền và 13/16 người thuộc nhóm mục tiêu thấy QR thuận tiện. E1/E2 hỗ trợ lịch và attendance; E4/E5 hỗ trợ chia tiền và theo dõi; E6 hỗ trợ QR; E7 hỗ trợ minh bạch Tier và chỉnh đội. Quyền riêng tư Tier là quyết định thiết kế của TV1.
 
 Mẫu nhỏ, chủ yếu phản ánh lời kể và ý định, chưa chứng minh adoption hoặc hiệu quả thực tế. Câu Q13 có 9/16 phản hồi chọn quá giới hạn ba lựa chọn; số đếm 14/16 chọn thông báo chỉ được dùng như tín hiệu quan tâm, không phải thứ hạng top 3 hợp lệ. Bảy phản hồi không chơi bóng được dùng cho peer feedback, tách khỏi trải nghiệm nhóm mục tiêu.
 
@@ -17,7 +19,7 @@ Impact đo đóng góp cho hành trình và mức hỗ trợ của bằng chứn
 | F1 — Lịch trận, JOIN/LEAVE, danh sách dự kiến | 5 | 3 | Impact cao / effort thấp | Giữ: đầu vào của toàn bộ hành trình, E1/E2. |
 | F2 — Thông báo trận và nhắc chưa vote | 4 | 4 | Impact cao / effort cao | Giữ: quyết định §7.5; cần xử lý quyền thông báo và dừng nhắc đúng lúc. |
 | F3 — Điểm danh và admin xác nhận người có mặt | 5 | 3 | Impact cao / effort thấp | Giữ: xử lý lệch vote/thực tế, E2/E4. |
-| F4 — Tier, bố trí thủ môn, chỉnh đội và riêng tư | 3 | 5 | Impact thấp / effort cao | Giữ có giới hạn theo §7.6; giá trị thời gian/công bằng còn cần kiểm chứng. |
+| F4 — Tier, bố trí thủ môn, chỉnh đội và riêng tư | 3 | 5 | Impact thấp / effort cao | Giữ có giới hạn theo [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); giá trị thời gian/công bằng còn cần kiểm chứng. |
 | F5 — Tính số tiền mỗi người cần trả và tạo VietQR | 5 | 3 | Impact cao / effort thấp | Giữ: minh bạch cách tính, giảm nhập lại thông tin chuyển khoản, E4–E6. |
 | F6 — Trạng thái và xác nhận thủ công | 5 | 3 | Impact cao / effort thấp | Giữ: hoàn tất luồng tiền ngay cả khi H-A5 chưa được giải đáp. |
 | F6 nâng cao — Xác nhận qua webhook đối soát | 3 | 5 | Impact thấp / effort cao | Có điều kiện: chỉ triển khai khi T-03 chứng minh khả thi theo H-A5. |

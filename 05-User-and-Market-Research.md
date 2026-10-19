@@ -4,6 +4,14 @@
 - **Trạng thái:** Bản nháp - chờ review
 - **Issue liên quan:** [Gói B — Issue #2](https://github.com/HitDad/HitDad/issues/2)
 
+## Bằng chứng và truy vết
+
+- [Dữ liệu khảo sát ẩn danh: 23 dòng, từ điển câu hỏi, mẫu số và lựa chọn vượt giới hạn](15-Survey-Anonymized-Data).
+- [Danh mục E1–E7 và chuỗi nguồn → finding → story → feature → flow → issue](14-Evidence-Register).
+- [Bằng chứng pilot: bản trích Gói B và trạng thái dữ liệu gốc còn thiếu](16-Pilot-Evidence).
+
+Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Nhóm xác nhận chưa có ảnh/log/bản xuất pilot gốc; bản tổng hợp pilot không được coi là dữ liệu độc lập đã xác minh.
+
 ## 5.1. Phạm vi và phương pháp
 
 Nhóm phân tích **23 phản hồi**, được ghi nhận từ **07/10/2026 đến
@@ -211,7 +219,7 @@ một trận, chưa đại diện toàn bộ pilot.
 - Có Tier khác danh sách gốc; cần làm rõ lịch sử điều chỉnh.
 - Thiếu timestamp và nguồn xác nhận thanh toán, nên chưa kết luận thu tiền
   nhanh hơn hoặc cập nhật tự động.
-- Cần xác nhận quy tắc làm tròn khoản đóng và bổ sung link evidence ẩn danh.
+- Cần xác nhận quy tắc làm tròn khoản đóng. [PILOT-SUM-01](16-Pilot-Evidence) công khai bản trích báo cáo ẩn danh; ảnh/log/bản xuất gốc vẫn chưa có. Tổng số trận/session giữa các tài liệu chưa thống nhất, được ghi rõ trong trang bằng chứng pilot.
 
 ### Liên hệ giả định
 
@@ -234,15 +242,21 @@ Pilot cung cấp dữ liệu vận hành ban đầu, nhưng chưa đủ xác nh�
 | FIND05 | 6/6 người tổ chức đánh giá theo dõi thanh toán hữu ích; 13/16 đánh giá VietQR tiện | Hỗ trợ nhu cầu thanh toán; không xác nhận kỹ thuật A5 |
 | FIND06 | 4/6 người tổ chức tự báo công việc sau trận mất từ 11 phút trở lên | Không phải thời gian đo riêng thu tiền hoặc nhắc nợ |
 | FIND07 | 9/16 người dùng mục tiêu chọn quá 3 tính năng | Giới hạn độ tin cậy của phân tích ưu tiên |
+| FIND08 | 5/6 người tổ chức ghi nhận lệch vote/có mặt gây bất tiện khi chia tiền; 4/6 đồng ý tự tính tiền giảm thao tác | Hỗ trợ attendance và tính tiền; 1 trung lập, 1 phản đối tự tính tiền; chưa chứng minh hiệu quả thực tế |
+| FIND09 | 6/6 người tổ chức thấy thông báo hữu ích; 14/16 người dùng mục tiêu chọn thông báo ở câu tính năng | Tín hiệu quan tâm; đọc cùng FIND07, không phải thứ hạng top 3 hợp lệ |
 
 **Trạng thái bằng chứng:**
 - **A1:** Có tín hiệu tích cực về nhu cầu và ý định; chưa đủ xác nhận tự sử dụng.
 - **A2:** Chưa có số đo trực tiếp về thời gian và nguyên nhân.
 - **A5:** Có nhu cầu liên quan, chưa có bằng chứng kỹ thuật trong bộ khảo sát.
 
-Các quyết định sản phẩm chính thức được ghi tại
-Evidence Evaluation & Product Decisions.
+FIND01–FIND07 giữ nguyên mã hiện có. FIND08/FIND09 tách rõ các kết quả đã được trình bày ở §5.5/§5.6, không phải đợt thu thập mới. [Bảng đối chiếu E → FIND → nhu cầu → story → feature → flow → task/issue](14-Evidence-Register) chỉ rõ nguồn/câu hỏi/dòng cho từng kết luận.
+
+Các quyết định sản phẩm chính thức được ghi tại [Evidence Evaluation & Product Decisions](07-Evidence-Evaluation-and-Decisions).
 
 ## Nguồn
 
-- Biểu mẫu khảo sát: [link.](https://docs.google.com/forms/d/156W0eNePpj9ySMyq7op0R5h41ZngfAHkuuAT4jatQaY/edit)
+- [SURVEY-23 — snapshot khảo sát ẩn danh, từ điển câu hỏi và các dòng R01–R23](15-Survey-Anonymized-Data).
+- [Nội dung bảng hỏi ở chế độ trả lời](https://docs.google.com/forms/d/156W0eNePpj9ySMyq7op0R5h41ZngfAHkuuAT4jatQaY/viewform); không cần gửi câu trả lời để đọc bằng chứng.
+- [PILOT-SUM-01 — trích báo cáo Gói B, đội hình/số liệu được nhóm báo cáo và giới hạn xác minh](16-Pilot-Evidence).
+- [Evidence Register E1–E7 và truy vết tới issues thực tế](14-Evidence-Register).

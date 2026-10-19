@@ -20,8 +20,14 @@ Nhóm: Hiền và nhiều tài.
 12. [Critical User Flows](12-Critical-User-Flows)
 13. [Project Plan](13-Project-Plan)
 
+### Phụ lục bằng chứng
+
+- [Evidence Register và truy vết E1–E7](14-Evidence-Register)
+- [Dữ liệu khảo sát ẩn danh](15-Survey-Anonymized-Data)
+- [Báo cáo pilot và trạng thái dữ liệu gốc](16-Pilot-Evidence)
+
 ## Tài nguyên
 - [GitHub Organization](https://github.com/HitDad)
 - [Repository](https://github.com/HitDad/HitDad)
 - GitHub Project: bổ sung sau khi tạo
-- Research Evidence: 
+- [Research Evidence: dữ liệu ẩn danh, nguồn và truy vết](14-Evidence-Register)

@@ -2,6 +2,10 @@
 
 [Impact–Effort Matrix](09-Impact-Effort-Matrix) · [MVP Scope](10-MVP-Scope) · [User Stories](11-User-Stories) · [Critical User Flows](12-Critical-User-Flows) · [Project Plan](13-Project-Plan)
 
+[Nguồn E1–E7 và bảng truy vết đầy đủ](14-Evidence-Register) · [Dữ liệu khảo sát ẩn danh](15-Survey-Anonymized-Data) · [Báo cáo pilot và dữ liệu còn thiếu](16-Pilot-Evidence)
+
+E1–E7 là nhóm bằng chứng, FINDxx là phát hiện tại Research; mapping được định nghĩa trong Evidence Register. H-A1/H-A2/H-A5 tương ứng A1/A2/A5. Bảng truy vết không coi giả thuyết là kết quả nghiên cứu.
+
 N1: biết lịch kịp thời; N2: biết quân số dự kiến; N3: xác định người thực sự có mặt; N4: có đội hình hợp lý và hiểu cách xếp Tier/chia đội; N5: tính chính xác số tiền từng người phải trả.
 
 **N6: Thành viên biết mình phải trả bao nhiêu, vì sao ra số tiền đó và cần chuyển cho ai; có mã QR chứa đúng thông tin người nhận và số tiền để hạn chế nhập lại, nhập sai khi chuyển khoản.** Nhu cầu này được cụ thể hóa ở US8/US9 và F5.
@@ -23,12 +27,16 @@ N7: giảm công sức theo dõi và đối chiếu thanh toán; vẫn sử dụ
 
 Các tiêu chí chấp nhận định hướng thiết kế và kiểm thử. Bảng sau nối bằng chứng và giả thuyết của TV1 với nhu cầu, yêu cầu, tính năng, luồng và công việc phát triển.
 
-| Evidence / giả thuyết | Need → Requirement → Story | MVP → Flow → Task |
-|---|---|---|
-| E1/E2, H-A1 | N1/N2 → R1/R2 → US1/US2 | F1 → UF1 → T-04/T-05 |
-| E1/E3 (giới hạn Q13) | N1 → R3 → US3 | F2 → UF1 → T-06 |
-| E2/E4 | N3 → R4 → US4 | F3 → UF2 → T-07 |
-| E7, H-A2; quyết định §7.6 | N4 → R5/R6 → US5/US6 | F4 → UF2 → T-02/T-08 |
-| E7; quyết định §7.6 | N4 → R6 → US7 | F4 → Luồng hỗ trợ Tier cho UF2 → T-04/T-09 |
-| E4/E5/E6 | N5/N6 → R7/R8 → US8/US9 | F5 → UF3 → T-10 |
-| E5, H-A5 | N7 → R9 → US10 | F6 → UF3 → T-03/T-11/T-12 |
+| Evidence / giả thuyết | Need → Requirement → Story | MVP → Flow → Task | Issue thực tế |
+|---|---|---|---|
+| [E1](14-Evidence-Register#e1)/[E2](14-Evidence-Register#e2), H-A1 | N1/N2 → R1/R2 → US1/US2 | F1 → UF1 → T-04/T-05 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E1](14-Evidence-Register#e1)/[E3](14-Evidence-Register#e3) (giới hạn Q13) | N1 → R3 → US3 | F2 → UF1 → T-06 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E2](14-Evidence-Register#e2)/[E4](14-Evidence-Register#e4) | N3 → R4 → US4 | F3 → UF2 → T-07 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E7](14-Evidence-Register#e7), H-A2; quyết định [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) | N4 → R5/R6 → US5/US6 | F4 → UF2 → T-02/T-08 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E7](14-Evidence-Register#e7); quyết định [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) | N4 → R6 → US7 | F4 → Luồng hỗ trợ Tier cho UF2 → T-04/T-09 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E4](14-Evidence-Register#e4)/[E5](14-Evidence-Register#e5)/[E6](14-Evidence-Register#e6) | N5/N6 → R7/R8 → US8/US9 | F5 → UF3 → T-10 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+| [E5](14-Evidence-Register#e5), H-A5 | N7 → R9 → US10 | F6 → UF3 → T-03/T-11/T-12 | [#2: bằng chứng](https://github.com/HitDad/HitDad/issues/2), [#4: scope và kế hoạch](https://github.com/HitDad/HitDad/issues/4) |
+
+Issue #4 là gói lập kế hoạch MVP hiện hữu, chưa phải issue triển khai riêng cho từng T-xx. Task T-04–T-12 được định nghĩa tại [Project Plan](13-Project-Plan). [Issue #1](https://github.com/HitDad/HitDad/issues/1) điều phối quyết định và truy vết. Khi tạo issue triển khai, thay liên kết điều phối bằng URL tương ứng; không đánh dấu task hoàn thành chỉ vì đã có bảng này.
+
+E7 hỗ trợ xem Tier bản thân, hiểu tiêu chí và chỉnh đội. Quy định “không xem Tier người khác” ở US7 là quyết định thiết kế cần review, chưa được câu hỏi khảo sát xác nhận. H-A2 cần đo thời gian qua T-02; H-A5 cần kiểm chứng kỹ thuật T-03 trước phần webhook T-12.
