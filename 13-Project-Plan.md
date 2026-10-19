@@ -10,11 +10,11 @@ Lịch bàn giao ASS1 theo README/issue nhóm: hoàn thành gói D ngày **19/10
 
 | Task / milestone | Đầu ra và phụ thuộc | Vai trò triển khai | Trạng thái kế hoạch |
 |---|---|---|---|
-| T-01 / M0 Kiểm chứng | Thử hành vi dùng liên kết trong 4 trận mới theo §4; ghi rõ tự thao tác và nhập hộ | Research/pilot | Backlog |
-| T-02 / M0 | Đo riêng chờ người, chia đội, thủ môn; không lấy điểm đội thay thời gian | Research/pilot | Backlog |
-| T-03 / M0 | Kiểm chứng khả thi VietQR/webhook theo H-A5; không coi tài liệu nhà cung cấp là kết quả thử | Kỹ thuật tích hợp | Backlog |
+| T-01 / M0 Kiểm chứng | Thử hành vi dùng liên kết trong 4 trận mới (quy mô TV4 đề xuất), theo cách đánh giá tại [§4.3](04-Evidence-Plan#43-a1--mức-độ-chấp-nhận-của-thành-viên); ghi rõ tự thao tác và nhập hộ | Research/pilot | Backlog |
+| T-02 / M0 | Đo riêng chờ người, chia đội, thủ môn theo [§4.4](04-Evidence-Plan#44-a2--nguyên-nhân-thời-gian-chờ-tại-sân); không lấy điểm đội thay thời gian | Research/pilot | Backlog |
+| T-03 / M0 | Kiểm chứng khả thi VietQR/webhook theo H-A5 và [§4.5](04-Evidence-Plan#45-a5--khả-năng-xác-nhận-thanh-toán-tự-động); không coi tài liệu nhà cung cấp là kết quả thử | Kỹ thuật tích hợp | Backlog |
 | T-04 / M1 Nền tảng | Xác thực, phân quyền, mô hình dữ liệu, rà soát API; lựa chọn app/PWA theo đánh giá T-01 | Backend/mobile | Backlog |
-| T-09 / M1 Thiết lập dùng chung | Tiêu chí Tier, dữ liệu Tier và quyền xem theo vai trò; truy cập độc lập với buổi đá; sau T-04 | Backend/mobile | Backlog |
+| T-09 / M1 Thiết lập dùng chung | Tiêu chí Tier, dữ liệu Tier và quyền xem theo vai trò sau review [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); truy cập độc lập với buổi đá; sau T-04 | Backend/mobile | Backlog |
 | T-05 / M2 Trước trận | Lịch, JOIN/LEAVE, danh sách, khóa/hủy/lưu lỗi; sau T-04 | Backend/mobile | Backlog |
 | T-06 / M2 | Thông báo/nhắc đúng người và đúng trận; sau T-04/T-05 | Backend/mobile | Backlog |
 | T-07 / M3 Điểm danh | Check-in và admin xác nhận, tách dữ liệu nhập hộ; sau T-04/T-05 | Backend/mobile | Backlog |
@@ -34,28 +34,28 @@ Review kiểm tra phân quyền và riêng tư Tier ở T-04/T-09; lịch, thôn
 <!-- TV4-VERIFICATION-START -->
 ### 13.3. Verification checklist — xóa sau khi xác minh hoàn tất
 
-**Phần tạm dành cho người verify. Sau khi xác minh và cập nhật đủ năm phần, xóa toàn bộ Mục 13.3 trước khi chốt báo cáo.** Cập nhật biên tập ngày 19/10/2026; khảo sát và nguồn GitHub bên dưới được đối chiếu ngày 18/10/2026. Phần này không xác nhận dữ liệu đã được kiểm tra lại ngày 19/10. Không đưa thông tin đăng nhập hoặc phản hồi cá nhân vào báo cáo/Wiki.
+**Phần tạm dành cho người verify. Sau khi xác minh và cập nhật đủ năm phần, xóa toàn bộ Mục 13.3 trước khi chốt báo cáo.** Cập nhật biên tập và tham chiếu Wiki ngày 19/10/2026; bảng khảo sát bên dưới giữ lần đối chiếu dữ liệu ngày 18/10/2026. Lần sửa tham chiếu này không thu thập thêm phản hồi khảo sát. Không đưa thông tin đăng nhập hoặc phản hồi cá nhân vào báo cáo/Wiki.
 
 #### Các điểm cần xác minh trước khi bàn giao
 
 | Mã | Nội dung cần xác minh | Đầu mối / bằng chứng cần có | Cách xử lý hiện tại |
 |---|---|---|---|
 | V01 | File yêu cầu ASS1 và giới hạn 20 trang; TV4 4–5 trang, tối đa thêm 1 trang nếu cần | Đề bài gốc, bản ghép toàn nhóm và định dạng A4 | Chưa xác nhận số trang thực tế của bản ghép; kiểm tra sau dàn trang. |
-| V02 | E1–E7, N1–N7, R1–R9, US1–US10, F1–F6, UF1–UF3, T-01–T-12 dùng thống nhất | A: “Khả năng truy vết”, Mục 14; xác nhận và liên kết Wiki cuối | Năm phần dùng bộ mã TV1; cần đồng bộ lại mô tả T-08 (chia/chỉnh đội) và T-09 (Tier/quyền, chuyển sang M1) với bảng truy vết A. |
+| V02 | E1–E7, N1–N7, R1–R9, US1–US10, F1–F6, UF1–UF3, T-01–T-12 dùng thống nhất | [Evidence Register](14-Evidence-Register) và bảng truy vết tại [User Stories](11-User-Stories) | Đối chiếu bộ mã với Evidence Register hiện hành; giữ T-08 cho chia/chỉnh đội và T-09/M1 cho Tier/quyền, đồng bộ chính sách xem Tier sau review. |
 | V03 | Snapshot khảo sát có thêm dòng sau lần đọc 18/10 hay không; 23 phản hồi có trùng người không | B: bảng dữ liệu gốc và phương pháp kiểm tra trùng | Giữ mốc dữ liệu rõ ràng; gọi là phản hồi, không gọi 23 người duy nhất. |
 | V04 | Q13 chọn tối đa 3; lịch sử sửa form và câu/cột trùng tên | A/B: cấu hình, lịch sử form nếu có | Giữ dữ liệu gốc; không gọi số đếm là top 3, không tự cắt lựa chọn hoặc loại toàn bộ hàng. |
-| V05 | 5 session mở vote / 2 trận đã đá; thời gian, người tham gia, khách, số tiền và ai thao tác | B: evidence register, log hoặc bằng chứng từng session | Không dùng 4 trận của Gói B cũ làm tổng hiện hành; không suy adoption từ thao tác nhập hộ. |
-| V06 | Findings B-F1–B-F8, mapping giả thuyết A2 và các mẫu số cũ 12 so với 23 | A/B: bản phân tích và mapping cuối | Không chỉ thay mẫu số; không gộp A2/Tier của B với H-A2/thời gian chết của A. |
+| V05 | Thống nhất phạm vi pilot, thời gian, người tham gia, khách, số tiền và ai thao tác | B: [phạm vi pilot chưa thống nhất](16-Pilot-Evidence#phạm-vi-pilot-chưa-thống-nhất) và register từng session | Các nguồn ghi tổng khác nhau; chưa chọn một tổng số để tính tỷ lệ, không suy adoption từ thao tác nhập hộ. |
+| V06 | Mapping E1–E7 với FIND01–FIND09, H-A1/H-A2/H-A5 và mẫu số khảo sát | A/B: [Evidence Register](14-Evidence-Register) | Dùng mapping hiện hành tại Evidence Register; không suy E1 = FIND01 theo thứ tự hoặc nhầm mã giả định trong Gói B cũ. |
 | V07 | Insights, mobile rationale và Canvas có làm thay đổi scope không | C: đầu ra theo issue #3; A/B/C review | Chưa có đầu ra C để kết luận đã match toàn bộ A/B/C. |
-| V08 | Đồng bộ TV1 §1.6 với §7.4; nguồn của yêu cầu riêng tư Tier; link bảng traceability | A: bản quyết định và liên kết đúng | Cơ bản xác nhận thủ công; webhook có điều kiện; riêng tư Tier là quyết định thiết kế. |
+| V08 | Đồng bộ quyết định thanh toán, quyền xem Tier và liên kết truy vết | A: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động); [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); [Evidence Register](14-Evidence-Register) | Xác nhận thủ công cơ bản, webhook có điều kiện; quyền xem Tier người khác còn cần review, chưa mặc định chỉ xem Tier bản thân. |
 | V09 | Mức triển khai Web theo role và API: check-in, chỉnh tay, Tier, push, webhook | Kiểm tra read-only mã/API hoặc kế hoạch test được cho phép | Chỉ ghi nhận UI đã quan sát; chưa thao tác ghi hay khẳng định backend hoạt động. |
 | V10 | Effort, nguồn lực, thời lượng M0–M4 và owner cá nhân | Nhóm trưởng và dev review ước lượng; lịch triển khai | Điểm là ước lượng TV4; bảng task gán vai trò. T-09 thuộc M1, phụ thuộc T-04; T-08 phụ thuộc T-07/T-09; xác nhận lại cùng dev và A. |
-| V11 | Ngưỡng đạt T-01/T-02/T-03 và cách đo trước/sau | A/B: kế hoạch bằng chứng §4 và protocol thử nghiệm | Giữ các thử nghiệm ở Backlog; không bịa baseline, thời gian hoặc kết quả 4 trận. |
+| V11 | Ngưỡng đạt T-01/T-02/T-03 và cách đo trước/sau | A/B: [§4.3](04-Evidence-Plan#43-a1--mức-độ-chấp-nhận-của-thành-viên), [§4.4](04-Evidence-Plan#44-a2--nguyên-nhân-thời-gian-chờ-tại-sân) và [§4.5](04-Evidence-Plan#45-a5--khả-năng-xác-nhận-thanh-toán-tự-động) | Giữ thử nghiệm ở Backlog; quy mô 4 trận là đề xuất TV4 cần chốt, không phải số trận được quy định trong Evidence Plan hiện hành. |
 | V12 | Nhiều khung giờ có cần cho mobile; thay giờ xử lý vote cũ thế nào | A/C, người tổ chức; hành vi Web làm tham chiếu | Không tự mang mọi chức năng Web sang mobile; làm rõ quy tắc trước thiết kế chi tiết F1. |
 | V13 | Khách vãng lai, đến muộn, miễn/giảm, làm tròn, thay attendance sau thanh toán | Người tổ chức và B: tình huống thực tế, quy tắc tính được duyệt | Giữ kiểm tra tổng tiền và bước rà soát; chưa tự chọn công thức hay số khách. |
-| V14 | Chia Tier, thiếu thủ môn, điểm công bằng và tác động thời gian | Người tổ chức; kết quả T-02; quyết định §7.6 | Không suy cân điểm là công bằng thực tế hay giảm thời gian chết. |
+| V14 | Chia Tier, thiếu thủ môn, điểm công bằng và tác động thời gian | Người tổ chức; kết quả T-02; [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) | Không suy cân điểm là công bằng thực tế hay giảm thời gian chết. |
 | V15 | Khả thi callback, bảo mật, chống trùng, dữ liệu đối chiếu và fallback | Tích hợp/Backend: kết quả T-03 theo H-A5 | QR/quét/báo chuyển không phải xác nhận ngân hàng; giữ đối soát thủ công. |
-| V16 | Review chéo B, nhóm trưởng, quyền truy cập nguồn, link và Mermaid khi ghép Wiki | Người phụ trách và nhóm trưởng | Chưa publish/push; chỉ cập nhật các file bàn giao. |
+| V16 | Review chéo B, nhóm trưởng, quyền truy cập nguồn, link và Mermaid khi ghép Wiki | Người phụ trách và nhóm trưởng | Đã đồng bộ 5 trang TV4 trên Wiki; còn chờ review và verify nội dung. |
 
 #### Kết quả rà soát ngữ nghĩa ngày 19/10/2026
 
@@ -73,22 +73,22 @@ Review kiểm tra phân quyền và riêng tư Tier ở T-04/T-09; lịch, thôn
 
 | Đầu việc ASS1 | Đầu mối theo phân công GitHub | Trạng thái của bản bàn giao này |
 |---|---|---|
-| D01–D05 | Tôn Văn Gia Bảo | Có bản Markdown; chưa publish, chưa đề nghị Done |
+| D01–D05 | Tôn Văn Gia Bảo | Đã đồng bộ bản Markdown lên 5 trang Wiki; chưa đề nghị Done |
 | Evidence IDs, nguồn, mẫu số, 5 session/2 trận, tự thao tác/nhập hộ | Nguyễn Tăng Vũ — B, issue #2; D review chéo B | Chờ B chốt register và nhận xét; không coi ghi chú lỗi là review đã được xử lý |
 | Decisions và nối chuỗi truy vết | Vũ Đức Thắng — A, issue #1 | Có file nguồn; cần A xác nhận bộ mã và liên kết cuối |
 | Insights, mobile rationale và Canvas | Phạm Xuân Vũ — C, issue #3 | Chưa nhận bản đầu ra để chốt phạm vi |
 | Owner phát triển, Project, verify và tích hợp | Nguyễn Bảo Thiên — nhóm trưởng | Chờ chốt phân công/verify; D không tự giao việc thay nhóm trưởng |
 
-Năm đích bàn giao đã có khung Wiki: [D01](https://github.com/HitDad/HitDad/wiki/09-Impact-Effort-Matrix), [D02](https://github.com/HitDad/HitDad/wiki/10-MVP-Scope), [D03](https://github.com/HitDad/HitDad/wiki/11-User-Stories), [D04](https://github.com/HitDad/HitDad/wiki/12-Critical-User-Flows), [D05](https://github.com/HitDad/HitDad/wiki/13-Project-Plan). Đây là **đích dự kiến, chưa chứa bản Markdown này** tại lần kiểm tra. Khi được phép publish: xóa phần verification sau khi hoàn tất, kiểm tra Mermaid/nguồn/link, bổ sung link vào issue #4, chuyển Review; chỉ Done sau xử lý nhận xét B và nhóm trưởng xác nhận. T-01–T-12 bàn giao để nhóm trưởng phân rã, không đồng nhất với năm issue phân công ASS1.
+Năm đích bàn giao đã có khung Wiki: [D01](https://github.com/HitDad/HitDad/wiki/09-Impact-Effort-Matrix), [D02](https://github.com/HitDad/HitDad/wiki/10-MVP-Scope), [D03](https://github.com/HitDad/HitDad/wiki/11-User-Stories), [D04](https://github.com/HitDad/HitDad/wiki/12-Critical-User-Flows), [D05](https://github.com/HitDad/HitDad/wiki/13-Project-Plan). Năm trang đã được đồng bộ ngày 19/10/2026. Sau khi hoàn tất verify, xóa phần verification, kiểm tra Mermaid/nguồn/link và cập nhật bàn giao theo quy trình nhóm; chỉ Done sau xử lý nhận xét B và nhóm trưởng xác nhận. T-01–T-12 bàn giao để nhóm trưởng phân rã, không đồng nhất với năm issue phân công ASS1.
 
 ---
 
 #### Đồng bộ nguồn A/B/C và ghép bài
 
 - Nguồn điều phối hiện hành: README và issues #1–#4, đọc 18/10/2026. Hạn gói 19/10, hạn nộp 20/10 theo nhóm; không còn dùng hạn gốc 15/10 làm lịch vận hành.
-- Pilot: dùng 5 session vote/2 trận đã đá theo README và B #2; Gói B cũ ghi 4 trận không dùng làm tổng hiện hành. Cần B kiểm tra ngày, người tham gia, khoản được xác nhận, ai thao tác và log còn thiếu. Kế hoạch mới bốn trận của A không phải dữ liệu pilot cũ.
-- Khảo sát: đã kiểm tra trực tiếp 23 phản hồi khớp TV1 ngày 18/10; Gói B cũ dùng 12 nên cần phân tích lại, không thay mẫu số đơn thuần. Findings TV2 ghi B-F1–B-F8 để không trùng features F1–F6. TV2-A2/Tier khác TV1-A2/thời gian chết; cần A/B xác nhận mapping cuối.
-- TV1 §1.6 cần đồng bộ §7.4 về xác nhận thủ công cơ bản/webhook có điều kiện; E3 cần giới hạn câu chọn tối đa 3. Link Traceability trong A #1 hiện trỏ trang 09 Impact–Effort; A cần sửa về đúng bảng truy vết khi publish. Các file nguồn A/B/C và GitHub chưa được chỉnh sửa.
+- Pilot: đối chiếu [phạm vi pilot chưa thống nhất](16-Pilot-Evidence#phạm-vi-pilot-chưa-thống-nhất) thay vì chọn một tổng số từ các báo cáo. B cần kiểm tra register từng session, ngày, người tham gia, khoản được xác nhận, ai thao tác và log còn thiếu. Bốn trận mới ở T-01 là quy mô thử nghiệm TV4 đề xuất, không phải dữ liệu pilot hoặc quy mô do Evidence Plan hiện hành ấn định.
+- Khảo sát: snapshot 23 phản hồi được định nghĩa tại [Evidence Register](14-Evidence-Register) và [Survey Anonymized Data](15-Survey-Anonymized-Data). Dùng FIND01–FIND09 cho findings; F1–F6 cho features; H-A1/H-A2/H-A5 tương ứng A1/A2/A5. Không dùng mẫu số hoặc mã giả định của Gói B cũ thay cho mapping hiện hành.
+- Tham chiếu quyết định hiện hành: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động) cho xác nhận tiền; [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) cho chia đội và review quyền xem Tier; [§7.5](07-Evidence-Evaluation-and-Decisions#75-tổng-hợp-thay-đổi-đối-với-dự-án) cho tổng hợp hướng xử lý. Bảng truy vết và định nghĩa E1–E7 nằm tại [Evidence Register](14-Evidence-Register). Chỉ cập nhật các trang TV4 (09–13).
 
 
 #### Bảng đối chiếu khảo sát
@@ -108,9 +108,9 @@ Nguồn: bảng phản hồi gốc đọc ngày 18/10/2026, dòng mới nhất 1
 | Theo dõi đã/chưa trả | 6/6 người tổ chức đồng ý | Khớp E5; chưa chứng minh tiết kiệm thời gian thực. |
 | Minh bạch khoản / QR | Mỗi câu có 13/16 đồng ý; minh bạch có 2 trung lập, 1 hoàn toàn không đồng ý; QR có 1 trung lập, 2 không đồng ý | Khớp E5/E6; giữ cả ý kiến trái chiều. |
 | Ý định dùng lịch/vote | 8/10 mọi/hầu hết trận; 1 một số trận; 1 hiếm khi | Khớp TV1; không phải adoption. |
-| Tier giúp cân bằng | Người chơi: 6/10 đồng ý, 3 trung lập, 1 hoàn toàn không đồng ý; tổ chức: 3/6 đồng ý, 1 trung lập, 2 không đồng ý | Khớp §7.6; không kết luận thuật toán công bằng thực tế. |
+| Tier giúp cân bằng | Người chơi: 6/10 đồng ý, 3 trung lập, 1 hoàn toàn không đồng ý; tổ chức: 3/6 đồng ý, 1 trung lập, 2 không đồng ý | Đối chiếu [E7](14-Evidence-Register#e7) và [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); không kết luận thuật toán công bằng thực tế. |
 | Muốn admin chỉnh đội | 6/10 người chơi và 4/6 người tổ chức đồng ý | Khớp E7; người chơi còn 3 trung lập/1 phản đối, tổ chức 1 trung lập/1 phản đối. |
-| Lo ngại tiêu chí Tier không minh bạch | 3/10 người chơi | Khớp §7.6. |
+| Lo ngại tiêu chí Tier không minh bạch | 3/10 người chơi | Đối chiếu [E7](14-Evidence-Register#e7). |
 | Q13: thông báo / chia tiền / Tier | 14/16, 10/16, 5/16 lượt chọn; 9/16 phản hồi quá 3 lựa chọn | Số đếm khớp TV1, nhưng không hợp lệ để gọi là xếp hạng top 3. Trong 7 phản hồi tuân thủ: thông báo 6/7, chia tiền 3/7, Tier 0/7; chỉ là phân tích nhạy cảm nhỏ, không dùng để bác bỏ nhu cầu Tier. |
 | Peer feedback | 2/7 sẵn sàng sử dụng; 5/7 trung lập; 3/7 đồng ý tách tác vụ khỏi chat, 2 trung lập, 2 không đồng ý | Khớp TV1; nhóm không chơi không tương đương người dùng mục tiêu và không đủ để quy nguyên nhân khác biệt cho quan hệ với nhóm. |
 
