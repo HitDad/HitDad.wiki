@@ -2,7 +2,7 @@
 
 [Impact–Effort Matrix](09-Impact-Effort-Matrix) · [MVP Scope](10-MVP-Scope) · [User Stories](11-User-Stories) · [Critical User Flows](12-Critical-User-Flows) · [Project Plan](13-Project-Plan)
 
-Ba luồng mô tả hành vi của mobile MVP theo phạm vi F1–F6 và quyết định tại Mục 7 của TV1. Đăng nhập và kiểm tra quyền là tiền điều kiện; khi lưu thất bại, hệ thống giữ trạng thái trước đó, báo lỗi và cho thử lại.
+Ba luồng mô tả hành vi của mobile MVP theo phạm vi F1–F6 và quyết định tại [Mục 7 — Đánh giá bằng chứng và quyết định](07-Evidence-Evaluation-and-Decisions). Đăng nhập và kiểm tra quyền là tiền điều kiện; khi lưu thất bại, hệ thống giữ trạng thái trước đó, báo lỗi và cho thử lại.
 
 ### UF1 — Trước trận: lịch, thông báo và JOIN/LEAVE
 
@@ -23,7 +23,7 @@ Thành viên được đổi phản hồi khi trận còn mở và chưa hết h
 
 ### UF2 — Tại sân: xác nhận có mặt và chia đội
 
-**Luồng hỗ trợ Tier:** ngoài thời điểm tại sân, thành viên mở mục Tier để xem Tier của mình và tiêu chí; admin truy cập thông tin Tier theo quyền. T-09/M1 chuẩn bị tiêu chí, dữ liệu và quyền truy cập để UF2 sử dụng. Việc xem Tier/tiêu chí không phải bước bắt buộc lặp lại khi điểm danh hoặc chia đội.
+**Luồng hỗ trợ Tier:** ngoài thời điểm tại sân, thành viên mở mục Tier để xem Tier của mình và tiêu chí; admin truy cập thông tin Tier theo quyền. T-09/M1 chuẩn bị tiêu chí, dữ liệu và quyền truy cập để UF2 sử dụng; chính sách xem Tier được chốt qua review theo [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier). Việc xem Tier/tiêu chí không phải bước bắt buộc lặp lại khi điểm danh hoặc chia đội.
 
 ```mermaid
 flowchart TD
