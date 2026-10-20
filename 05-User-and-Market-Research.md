@@ -10,7 +10,7 @@
 - [Danh mục E1–E7 và chuỗi nguồn → finding → story → feature → flow → issue](14-Evidence-Register).
 - [Bằng chứng pilot: bản trích Gói B và trạng thái dữ liệu gốc còn thiếu](16-Pilot-Evidence).
 
-Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Tăng Vũ – Evidences](Tăng-Vũ-‐-Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Năm ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
+Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Evidences](Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Năm ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
 
 ## 5.1. Phạm vi và phương pháp
 
@@ -31,19 +31,21 @@ và tiếp cận CLB; đây là mẫu thuận tiện, không đại diện toàn
 Không mặc định 16 người chơi/người tổ chức đều thuộc CLB CSE HitDad.
 Dữ liệu khảo sát phản ánh lời kể, cảm nhận và ý định, chưa phải hành vi trên app.
 
-## 5.2. Theo dõi lịch và chốt quân số
+## 5.2. Khó khăn khi chốt danh sách người tham gia
 
-**Người chơi — n=10.** Có 9/10 cho biết CLB đang dùng Messenger/Zalo; 1/10 dùng ghi chú hoặc danh sách thủ công. Trong ba tháng gần đây, 8/10 kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi 1–2 lần; 2/10 chưa từng.
+Nhóm hỏi **10 người chơi**: “Tình huống nào gây khó khăn nhất khi CLB chốt danh sách người tham gia?”. Kết quả được trình bày trong Hình 5.1.
 
-![Khó khăn lớn nhất khi chốt danh sách theo 10 phản hồi người chơi](https://github.com/user-attachments/assets/794cc0fe-eda4-4211-ac19-ade78fcba509)
+![Khó khăn lớn nhất khi chốt danh sách người tham gia theo 10 phản hồi người chơi](https://github.com/user-attachments/assets/794cc0fe-eda4-4211-ac19-ade78fcba509)
 
-*Hình 5.1. Khó khăn khi chốt danh sách, nhánh người chơi (n=10). Nguồn: ảnh kết quả khảo sát do nhóm đăng tại Tăng Vũ – Evidences.*
+*Hình 5.1. Tình huống gây khó khăn nhất khi chốt danh sách người tham gia, nhánh người chơi (n=10). Nguồn: [ảnh kết quả khảo sát trong Evidences](Evidences).*
 
-Trong mẫu, 6/10 chọn “đã vote nhưng không đến” là khó khăn lớn nhất; 2/10 chọn quên vote; 1/10 chọn không vote nhưng vẫn đến; 1/10 cho biết CLB ít gặp các tình huống này.
+Trong mẫu, **6/10 chọn “đã vote nhưng không đến”** là khó khăn lớn nhất; 2/10 chọn thành viên quên vote; 1/10 chọn không vote nhưng vẫn đến; 1/10 cho biết CLB ít gặp các tình huống này. Ở câu hỏi riêng dành cho người tổ chức, 5/6 đồng ý biến động phản hồi và người tham gia gây khó ước tính quân số; 1/6 trung lập.
 
-**Người tổ chức — n=6.** Có 6/6 đồng ý thông tin lịch/poll có thể bị trôi. Có 5/6 đồng ý biến động phản hồi và người tham gia gây khó chốt quân số; 1/6 trung lập.
+### Bối cảnh: công cụ tổ chức và phản hồi lịch
 
-**Diễn giải:** Kết quả ghi nhận bất tiện với group chat và sự khác biệt giữa đăng ký với có mặt. Đây là tự báo cáo, chưa đo số sự kiện hoặc tác động thực tế bằng log.
+Có 9/10 người chơi cho biết CLB đang dùng Messenger/Zalo; 1/10 dùng ghi chú hoặc danh sách thủ công. Trong ba tháng gần đây, 8/10 kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi 1–2 lần; 2/10 chưa từng. Ở nhóm người tổ chức, 6/6 đồng ý thông tin lịch/poll có thể bị trôi. Đây là kết quả từ các câu hỏi về công cụ và phản hồi lịch, tách khỏi câu hỏi chốt danh sách trong Hình 5.1.
+
+**Diễn giải:** Kết quả gợi ý cần phân biệt danh sách đăng ký với người thực tế có mặt, đồng thời duy trì thông tin trận dễ theo dõi. Đây là dữ liệu tự báo cáo, chưa đo số sự kiện hoặc tác động thực tế bằng log.
 
 ## 5.3. Ý định sử dụng và nhu cầu thông tin
 
