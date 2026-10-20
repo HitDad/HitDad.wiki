@@ -1,9 +1,3 @@
-# Tên nội dung: Evidence Evaluation and Decisions
-
-- **Người phụ trách:** Vũ Đức Thắng
-- **Trạng thái:** Đang soạn
-- **Issue liên quan:** [Gói A — Issue #1](https://github.com/HitDad/HitDad/issues/1)
-
 ## 7.1. Cơ sở đánh giá
 
 Nhóm sử dụng:
