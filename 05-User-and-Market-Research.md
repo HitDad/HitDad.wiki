@@ -10,7 +10,7 @@
 - [Danh mục E1–E7 và chuỗi nguồn → finding → story → feature → flow → issue](14-Evidence-Register).
 - [Bằng chứng pilot: bản trích Gói B và trạng thái dữ liệu gốc còn thiếu](16-Pilot-Evidence).
 
-Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Nhóm xác nhận chưa có ảnh/log/bản xuất pilot gốc; bản tổng hợp pilot không được coi là dữ liệu độc lập đã xác minh.
+Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Tăng Vũ – Evidences](Tăng-Vũ-‐-Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Năm ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
 
 ## 5.1. Phạm vi và phương pháp
 
@@ -33,51 +33,29 @@ Dữ liệu khảo sát phản ánh lời kể, cảm nhận và ý định, ch�
 
 ## 5.2. Theo dõi lịch và chốt quân số
 
-### Người chơi — n = 10
+**Người chơi — n=10.** Có 9/10 cho biết CLB đang dùng Messenger/Zalo; 1/10 dùng ghi chú hoặc danh sách thủ công. Trong ba tháng gần đây, 8/10 kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi 1–2 lần; 2/10 chưa từng.
 
-- **9/10** cho biết CLB đang dùng Messenger/Zalo;
-  **1/10** dùng ghi chú/danh sách thủ công.
-- **8/10** kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi **1–2 lần**
-  trong ba tháng gần đây; **2/10** chưa từng.
-- Khó khăn lớn nhất khi chốt danh sách:
+![Khó khăn lớn nhất khi chốt danh sách theo 10 phản hồi người chơi](https://github.com/user-attachments/assets/794cc0fe-eda4-4211-ac19-ade78fcba509)
 
-| Tình huống | Số người chọn |
-|---|---:|
-| Đã vote nhưng không đến | 6/10 |
-| Thành viên quên vote | 2/10 |
-| Không vote nhưng vẫn đến | 1/10 |
-| CLB ít gặp các tình huống trên | 1/10 |
+*Hình 5.1. Khó khăn khi chốt danh sách, nhánh người chơi (n=10). Nguồn: ảnh kết quả khảo sát do nhóm đăng tại Tăng Vũ – Evidences.*
 
-### Người tổ chức — n = 6
+Trong mẫu, 6/10 chọn “đã vote nhưng không đến” là khó khăn lớn nhất; 2/10 chọn quên vote; 1/10 chọn không vote nhưng vẫn đến; 1/10 cho biết CLB ít gặp các tình huống này.
 
-- **6/6** đồng ý thông tin lịch/poll có thể bị trôi.
-- **5/6** đồng ý biến động phản hồi và người tham gia gây khó chốt quân số;
-  **1/6** trung lập.
+**Người tổ chức — n=6.** Có 6/6 đồng ý thông tin lịch/poll có thể bị trôi. Có 5/6 đồng ý biến động phản hồi và người tham gia gây khó chốt quân số; 1/6 trung lập.
 
-**Diễn giải:** Kết quả ghi nhận bất tiện với group chat và sự khác biệt
-giữa đăng ký với có mặt. Tuy nhiên, đây là tự báo cáo, chưa đo số sự kiện
-hoặc tác động thực tế bằng log.
+**Diễn giải:** Kết quả ghi nhận bất tiện với group chat và sự khác biệt giữa đăng ký với có mặt. Đây là tự báo cáo, chưa đo số sự kiện hoặc tác động thực tế bằng log.
 
 ## 5.3. Ý định sử dụng và nhu cầu thông tin
 
-| Nội dung | Người chơi | Người tổ chức |
-|---|---:|---:|
-| Đồng ý khu vực riêng hiển thị trận sắp tới hữu ích | 8/10 | 4/6 |
-| Trung lập về khu vực thông tin riêng | 2/10 | 2/6 |
-| Đồng ý thông báo trận mới/nhắc vote hữu ích | Không hỏi bằng cùng thang | 6/6 |
+![Nhu cầu khu vực thông tin riêng và tần suất dự định dùng lịch/vote, nhánh người chơi](https://github.com/user-attachments/assets/4483a06a-9b14-4d32-b2ef-75a6cc14d0f2)
 
-Tần suất người chơi dự định dùng lịch/vote:
+*Hình 5.2. Câu 4–5 của nhánh người chơi, mỗi câu có 10 phản hồi. Hai biểu đồ chỉ mô tả người chơi; không gộp với sáu phản hồi người tổ chức.*
 
-| Tần suất | Số người |
-|---|---:|
-| Với mọi trận | 3/10 |
-| Với hầu hết các trận | 5/10 |
-| Chỉ một số trận | 1/10 |
-| Hiếm khi | 1/10 |
+Trong nhóm người chơi, 8/10 đồng ý khu vực riêng hiển thị trận sắp tới hữu ích; 2/10 trung lập. Tần suất dự định dùng lịch/vote gồm 3/10 với mọi trận, 5/10 với hầu hết các trận, 1/10 chỉ một số trận và 1/10 hiếm khi.
 
-**Diễn giải:** 8/10 người chơi thể hiện ý định dùng với hầu hết hoặc mọi trận.
-Đây là tín hiệu tích cực cho A1, nhưng chưa chứng minh họ tự thao tác,
-không cần nhắc hoặc sẵn sàng cài app.
+Ở nhóm người tổ chức, 4/6 đồng ý khu vực thông tin riêng hữu ích, 2/6 trung lập; 6/6 thấy thông báo trận mới/nhắc chưa vote hữu ích. Câu hỏi về thông báo không được hỏi người chơi bằng cùng thang đo, nên không so sánh trực tiếp hai nhóm ở chỉ số này.
+
+**Diễn giải:** 8/10 người chơi thể hiện ý định dùng với hầu hết hoặc mọi trận. Đây là tín hiệu tích cực cho A1, nhưng chưa chứng minh họ tự thao tác, không cần nhắc hoặc sẵn sàng cài app.
 
 ## 5.4. Chia đội theo Tier
 
@@ -104,76 +82,37 @@ công bằng hoặc tiết kiệm thời gian tại sân.
 
 ## 5.5. Chi phí và thanh toán
 
-### Công việc của người tổ chức — n = 6
+**Công việc người tổ chức — n=6.** Có 5/6 đồng ý danh sách vote khác số có mặt gây bất tiện khi chia tiền; 1/6 trung lập. Với việc tự tính tiền từ danh sách điểm danh, 4/6 đồng ý giúp giảm thao tác, 1/6 trung lập và 1/6 không đồng ý.
 
-| Nội dung | Đồng ý | Trung lập | Không đồng ý |
-|---|---:|---:|---:|
-| Danh sách vote khác số có mặt gây bất tiện khi chia tiền | 5 | 1 | 0 |
-| Tự tính tiền theo danh sách điểm danh giúp giảm thao tác | 4 | 1 | 1 |
-| Theo dõi đã trả/chưa trả giúp giảm công kiểm tra, nhắc tiền | 6 | 0 | 0 |
+![Theo dõi thanh toán và thời gian tự báo cáo cho công việc sau trận, nhánh người tổ chức](https://github.com/user-attachments/assets/43f33dd1-beb0-45ae-a2f2-bfc5b1cb737b)
 
-Thời gian tự báo cáo cho việc xác định người có mặt, tính tiền
-và theo dõi thanh toán:
+*Hình 5.3. Câu 10C–10D, nhánh người tổ chức (n=6). Đây là ý kiến và thời gian tự báo cáo, không phải thời gian đo bằng hệ thống.*
 
-| Khoảng thời gian | Số người tổ chức |
-|---|---:|
-| 5–10 phút | 2/6 |
-| 11–20 phút | 3/6 |
-| Trên 20 phút | 1/6 |
+Có 6/6 đồng ý theo dõi đã trả/chưa trả giúp giảm công kiểm tra, nhắc tiền. Thời gian tự báo cáo cho việc xác định người có mặt, tính tiền và theo dõi thanh toán gồm 2/6 ở mức 5–10 phút, 3/6 ở mức 11–20 phút và 1/6 trên 20 phút.
 
-Đây là thời gian của một nhóm công việc sau trận,
-không phải số phút đo riêng việc nhắc nợ hoặc thời gian tới khi thu đủ tiền.
+Đây là thời gian của cả nhóm công việc sau trận, không phải số phút đo riêng việc nhắc nợ hoặc thời gian tới khi thu đủ tiền.
 
-### Minh bạch và VietQR
+![Đánh giá minh bạch chi phí và VietQR của 16 phản hồi người chơi/người tổ chức](https://github.com/user-attachments/assets/cbaf11b2-58b7-4a31-8507-d31cd92a2646)
 
-| Nội dung | Người chơi đồng ý | Người tổ chức đồng ý | Tổng đồng ý |
-|---|---:|---:|---:|
-| Xem rõ tổng tiền, số người chia và khoản phải trả | 8/10 | 5/6 | 13/16 |
-| VietQR có sẵn đúng số tiền là tiện lợi | 8/10 | 5/6 | 13/16 |
+*Hình 5.4. Câu 11–12 của 16 phản hồi thuộc hai vai trò mục tiêu. “Đồng ý” trong báo cáo gộp mức 4 và 5; tỷ lệ phần trăm trên Google Form có thể được làm tròn.*
 
-Với minh bạch chi phí, tổng cộng 2 người trung lập và 1 không đồng ý.
-Với VietQR, 1 người trung lập và 2 không đồng ý.
+Với mỗi nội dung minh bạch khoản đóng và VietQR có sẵn số tiền, có 13/16 đồng ý, gồm 8/10 người chơi và 5/6 người tổ chức. Với minh bạch chi phí, 2 người trung lập và 1 không đồng ý; với VietQR, 1 trung lập và 2 không đồng ý.
 
-**Diễn giải:** Kết quả hỗ trợ nhu cầu minh bạch và theo dõi thanh toán.
-Sự đồng thuận với tự tính tiền thấp hơn theo dõi trạng thái, nên không
-đồng nhất mọi hình thức tự động hóa. Khảo sát chưa chứng minh thu tiền nhanh hơn
-hoặc khả thi xác nhận tự động qua webhook.
+**Diễn giải:** Kết quả hỗ trợ nhu cầu minh bạch và theo dõi thanh toán. Sự đồng thuận với tự tính tiền thấp hơn theo dõi trạng thái, nên không đồng nhất mọi hình thức tự động hóa. Khảo sát chưa chứng minh thu tiền nhanh hơn hoặc khả thi xác nhận tự động qua webhook.
 
 ## 5.6. Lượt chọn tính năng và phản hồi mở
 
-### Lượt chọn của 16 người chơi/người tổ chức
+![Lượt chọn tính năng trong 16 phản hồi thuộc hai vai trò mục tiêu](https://github.com/user-attachments/assets/74c1bc6e-e38c-45a9-8f66-e06acbd0877a)
 
-| Tính năng | Lượt chọn |
-|---|---:|
-| Thông báo trận mới/nhắc chưa vote | 14/16 |
-| Tự động tính và chia tiền sân | 10/16 |
-| Điểm danh người có mặt | 8/16 |
-| Tạo QR thanh toán | 8/16 |
-| Theo dõi đã trả/chưa trả | 7/16 |
-| Vote nhanh | 6/16 |
-| Xem lịch và thông tin trận | 6/16 |
-| Widget màn hình chính | 6/16 |
-| Chia đội theo Tier | 5/16 |
-| Xem kết quả và độ cân bằng | 4/16 |
+*Hình 5.5. Tất cả lượt chọn ở Câu 13 của 16 phản hồi người chơi/người tổ chức. Một số tên tính năng dài bị rút gọn trên ảnh; nội dung đầy đủ có trong bảng hỏi. Thứ tự các dòng là thứ tự của Form, không phải thứ hạng.*
 
-**Giới hạn quan trọng:** Có **9/16 phản hồi chọn quá 3 tính năng**,
-trái hướng dẫn của câu hỏi. Bảng trên mô tả tất cả lượt chọn,
-không phải thứ hạng “top 3” hợp lệ.
+**Giới hạn quan trọng: 9/16 phản hồi chọn quá ba tính năng, trái hướng dẫn của câu hỏi. Biểu đồ mô tả tất cả lượt chọn, không phải thứ hạng “top 3” hợp lệ.**
 
-Trong 7 phản hồi tuân thủ giới hạn, thông báo được chọn 6/7;
-vote nhanh và tự tính tiền cùng 3/7. Mẫu này quá nhỏ và đã loại nhiều phản hồi,
-nên chỉ dùng kiểm tra bổ sung, không thay thế toàn bộ phân tích.
+Thông báo trận mới/nhắc chưa vote được chọn 14/16; tự tính và chia tiền 10/16; điểm danh và tạo QR cùng 8/16. Các lượt chọn chỉ mô tả mức quan tâm trong mẫu, chưa quyết định tính năng nào phải thuộc MVP.
 
-### Ý kiến mở
+Trong bảy phản hồi tuân thủ giới hạn, thông báo được chọn 6/7; vote nhanh và tự tính tiền cùng 3/7. Mẫu này quá nhỏ và đã loại nhiều phản hồi, nên chỉ dùng kiểm tra bổ sung, không thay thế toàn bộ phân tích.
 
-Các chủ đề có thể khai thác tiếp:
-- Thành viên đăng ký nhưng không đến; có đề xuất áp dụng hình phạt.
-- Lo ngại xếp Tier thiên vị hoặc làm mất lòng thành viên.
-- Đề xuất danh sách chờ/khách vãng lai từ người không chơi bóng.
-
-Đây là gợi ý, chưa phải yêu cầu đã xác nhận.
-Một số ý kiến mang tính đùa hoặc chưa rõ nghĩa cần được làm rõ,
-không diễn giải thành nhu cầu sản phẩm chắc chắn.
+**Ý kiến mở.** Các chủ đề có thể khai thác tiếp gồm thành viên đăng ký nhưng không đến; lo ngại xếp Tier thiên vị hoặc làm mất lòng thành viên; đề xuất danh sách chờ/khách vãng lai từ người không chơi bóng. Đây là gợi ý, chưa phải yêu cầu đã xác nhận. Một số ý kiến mang tính đùa hoặc chưa rõ nghĩa cần được làm rõ, không diễn giải thành nhu cầu sản phẩm chắc chắn.
 
 ## 5.7. Đánh giá concept của người không chơi bóng — n = 7
 

@@ -1,3 +1,5 @@
+![CSE HitDad — Sports Club Management Platform](https://raw.githubusercontent.com/HitDad/HitDad/main/docs/assets/hitdad-banner-16x9.png)
+
 # CSE HitDad — Assignment 1
 Product Discovery & Foundation
 
