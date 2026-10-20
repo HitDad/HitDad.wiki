@@ -41,13 +41,13 @@ Review kiểm tra phân quyền và riêng tư Tier ở T-04/T-09; lịch, thôn
 | Mã | Nội dung cần xác minh | Đầu mối / bằng chứng cần có | Cách xử lý hiện tại |
 |---|---|---|---|
 | V01 | File yêu cầu ASS1 và giới hạn 20 trang; TV4 4–5 trang, tối đa thêm 1 trang nếu cần | Đề bài gốc, bản ghép toàn nhóm và định dạng A4 | Chưa xác nhận số trang thực tế của bản ghép; kiểm tra sau dàn trang. |
-| V02 | E1–E7, N1–N7, R1–R9, US1–US10, F1–F6, UF1–UF3, T-01–T-12 dùng thống nhất | [Evidence Register](14-Evidence-Register) và bảng truy vết tại [User Stories](11-User-Stories) | Đối chiếu bộ mã với Evidence Register hiện hành; giữ T-08 cho chia/chỉnh đội và T-09/M1 cho Tier/quyền, đồng bộ chính sách xem Tier sau review. |
+| V02 | FIND01–FIND09, N1–N7, R1–R9, US1–US10, F1–F6, UF1–UF3, T-01–T-12 dùng thống nhất | Findings tại [User / Market Research](05-User-and-Market-Research) và bảng truy vết tại [User Stories](11-User-Stories) | Đối chiếu findings, stories và tasks; giữ T-08 cho chia/chỉnh đội và T-09/M1 cho Tier/quyền, đồng bộ chính sách xem Tier sau review. |
 | V03 | Snapshot khảo sát có thêm dòng sau lần đọc 18/10 hay không; 23 phản hồi có trùng người không | B: bảng dữ liệu gốc và phương pháp kiểm tra trùng | Giữ mốc dữ liệu rõ ràng; gọi là phản hồi, không gọi 23 người duy nhất. |
 | V04 | Q13 chọn tối đa 3; lịch sử sửa form và câu/cột trùng tên | A/B: cấu hình, lịch sử form nếu có | Giữ dữ liệu gốc; không gọi số đếm là top 3, không tự cắt lựa chọn hoặc loại toàn bộ hàng. |
-| V05 | Thống nhất phạm vi pilot, thời gian, người tham gia, khách, số tiền và ai thao tác | B: [phạm vi pilot chưa thống nhất](16-Pilot-Evidence#phạm-vi-pilot-chưa-thống-nhất) và register từng session | Các nguồn ghi tổng khác nhau; chưa chọn một tổng số để tính tỷ lệ, không suy adoption từ thao tác nhập hộ. |
-| V06 | Mapping E1–E7 với FIND01–FIND09, H-A1/H-A2/H-A5 và mẫu số khảo sát | A/B: [Evidence Register](14-Evidence-Register) | Dùng mapping hiện hành tại Evidence Register; không suy E1 = FIND01 theo thứ tự hoặc nhầm mã giả định trong Gói B cũ. |
+| V05 | Thống nhất phạm vi pilot, thời gian, người tham gia, khách, số tiền và ai thao tác | B: [nghiên cứu pilot tại mục 5.8](05-User-and-Market-Research#58-nghiên-cứu-pilot-web) và dữ liệu từng session | Các nguồn ghi tổng khác nhau; chưa chọn một tổng số để tính tỷ lệ, không suy adoption từ thao tác nhập hộ. |
+| V06 | Liên hệ FIND01–FIND09 với user stories, H-A1/H-A2/H-A5 và mẫu số khảo sát | A/B: [User / Market Research](05-User-and-Market-Research) và [User Stories](11-User-Stories) | Dùng mã findings và giả định hiện hành; không nhầm mã giả định trong Gói B cũ. |
 | V07 | Insights, mobile rationale và Canvas có làm thay đổi scope không | C: đầu ra theo issue #3; A/B/C review | Chưa có đầu ra C để kết luận đã match toàn bộ A/B/C. |
-| V08 | Đồng bộ quyết định thanh toán, quyền xem Tier và liên kết truy vết | A: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động); [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); [Evidence Register](14-Evidence-Register) | Xác nhận thủ công cơ bản, webhook có điều kiện; quyền xem Tier người khác còn cần review, chưa mặc định chỉ xem Tier bản thân. |
+| V08 | Đồng bộ quyết định thanh toán, quyền xem Tier và liên kết truy vết | A: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động); [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) | Xác nhận thủ công cơ bản, webhook có điều kiện; quyền xem Tier người khác còn cần review, chưa mặc định chỉ xem Tier bản thân. |
 | V09 | Mức triển khai Web theo role và API: check-in, chỉnh tay, Tier, push, webhook | Kiểm tra read-only mã/API hoặc kế hoạch test được cho phép | Chỉ ghi nhận UI đã quan sát; chưa thao tác ghi hay khẳng định backend hoạt động. |
 | V10 | Effort, nguồn lực, thời lượng M0–M4 và owner cá nhân | Nhóm trưởng và dev review ước lượng; lịch triển khai | Điểm là ước lượng TV4; bảng task gán vai trò. T-09 thuộc M1, phụ thuộc T-04; T-08 phụ thuộc T-07/T-09; xác nhận lại cùng dev và A. |
 | V11 | Ngưỡng đạt T-01/T-02/T-03 và cách đo trước/sau | A/B: [§4.3](04-Evidence-Plan#43-a1--mức-độ-chấp-nhận-của-thành-viên), [§4.4](04-Evidence-Plan#44-a2--nguyên-nhân-thời-gian-chờ-tại-sân) và [§4.5](04-Evidence-Plan#45-a5--khả-năng-xác-nhận-thanh-toán-tự-động) | Giữ thử nghiệm ở Backlog; quy mô 4 trận là đề xuất TV4 cần chốt, không phải số trận được quy định trong Evidence Plan hiện hành. |
@@ -74,7 +74,7 @@ Review kiểm tra phân quyền và riêng tư Tier ở T-04/T-09; lịch, thôn
 | Đầu việc ASS1 | Đầu mối theo phân công GitHub | Trạng thái của bản bàn giao này |
 |---|---|---|
 | D01–D05 | Tôn Văn Gia Bảo | Đã đồng bộ bản Markdown lên 5 trang Wiki; chưa đề nghị Done |
-| Evidence IDs, nguồn, mẫu số, 5 session/2 trận, tự thao tác/nhập hộ | Nguyễn Tăng Vũ — B, issue #2; D review chéo B | Chờ B chốt register và nhận xét; không coi ghi chú lỗi là review đã được xử lý |
+| Findings, nguồn, mẫu số, 5 session/2 trận, tự thao tác/nhập hộ | Nguyễn Tăng Vũ — B, issue #2; D review chéo B | Chờ B chốt nguồn và nhận xét; không coi ghi chú lỗi là review đã được xử lý |
 | Decisions và nối chuỗi truy vết | Vũ Đức Thắng — A, issue #1 | Có file nguồn; cần A xác nhận bộ mã và liên kết cuối |
 | Insights, mobile rationale và Canvas | Phạm Xuân Vũ — C, issue #3 | Chưa nhận bản đầu ra để chốt phạm vi |
 | Owner phát triển, Project, verify và tích hợp | Nguyễn Bảo Thiên — nhóm trưởng | Chờ chốt phân công/verify; D không tự giao việc thay nhóm trưởng |
@@ -86,9 +86,9 @@ Năm đích bàn giao đã có khung Wiki: [D01](https://github.com/HitDad/HitDa
 #### Đồng bộ nguồn A/B/C và ghép bài
 
 - Nguồn điều phối hiện hành: README và issues #1–#4, đọc 18/10/2026. Hạn gói 19/10, hạn nộp 20/10 theo nhóm; không còn dùng hạn gốc 15/10 làm lịch vận hành.
-- Pilot: đối chiếu [phạm vi pilot chưa thống nhất](16-Pilot-Evidence#phạm-vi-pilot-chưa-thống-nhất) thay vì chọn một tổng số từ các báo cáo. B cần kiểm tra register từng session, ngày, người tham gia, khoản được xác nhận, ai thao tác và log còn thiếu. Bốn trận mới ở T-01 là quy mô thử nghiệm TV4 đề xuất, không phải dữ liệu pilot hoặc quy mô do Evidence Plan hiện hành ấn định.
-- Khảo sát: snapshot 23 phản hồi được định nghĩa tại [Evidence Register](14-Evidence-Register) và [Survey Anonymized Data](15-Survey-Anonymized-Data). Dùng FIND01–FIND09 cho findings; F1–F6 cho features; H-A1/H-A2/H-A5 tương ứng A1/A2/A5. Không dùng mẫu số hoặc mã giả định của Gói B cũ thay cho mapping hiện hành.
-- Tham chiếu quyết định hiện hành: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động) cho xác nhận tiền; [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) cho chia đội và review quyền xem Tier; [§7.5](07-Evidence-Evaluation-and-Decisions#75-tổng-hợp-thay-đổi-đối-với-dự-án) cho tổng hợp hướng xử lý. Bảng truy vết và định nghĩa E1–E7 nằm tại [Evidence Register](14-Evidence-Register). Chỉ cập nhật các trang TV4 (09–13).
+- Pilot: B cần đối chiếu dữ liệu từng session, ngày, người tham gia, khoản được xác nhận, ai thao tác và log còn thiếu; không chọn một tổng số từ các báo cáo khi chưa đối chiếu. Bốn trận mới ở T-01 là quy mô thử nghiệm TV4 đề xuất, không phải dữ liệu pilot hoặc quy mô do Evidence Plan hiện hành ấn định.
+- Khảo sát: dùng 23 phản hồi được trình bày tại [User / Market Research](05-User-and-Market-Research). Dùng FIND01–FIND09 cho findings; F1–F6 cho features; H-A1/H-A2/H-A5 tương ứng A1/A2/A5. Không dùng mẫu số hoặc mã giả định của Gói B cũ thay cho mapping hiện hành.
+- Tham chiếu quyết định hiện hành: [§7.2/A5](07-Evidence-Evaluation-and-Decisions#a5--khả-năng-xác-nhận-thanh-toán-tự-động) cho xác nhận tiền; [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier) cho chia đội và review quyền xem Tier; [§7.5](07-Evidence-Evaluation-and-Decisions#75-tổng-hợp-thay-đổi-đối-với-dự-án) cho tổng hợp hướng xử lý. Chỉ cập nhật các trang TV4 (09–13).
 
 
 #### Bảng đối chiếu khảo sát
@@ -98,19 +98,19 @@ Nguồn: bảng phản hồi gốc đọc ngày 18/10/2026, dòng mới nhất 1
 | Nội dung | Kết quả đọc trực tiếp | Đối chiếu / giới hạn |
 |---|---|---|
 | Tổng và nhánh | 23 = 10 người chơi + 6 người tổ chức + 7 không chơi | Khớp TV1; các câu đầu nhánh và câu thanh toán chung phân bổ đúng theo vai trò trong dữ liệu đọc. |
-| Người chơi bỏ lỡ lịch trong 3 tháng | 8/10 chọn 1–2 lần; 2/10 chưa từng | Khớp E1. |
+| Người chơi bỏ lỡ lịch trong 3 tháng | 8/10 chọn 1–2 lần; 2/10 chưa từng | Khớp FIND01. |
 | Công cụ hiện tại của người chơi | 9/10 Messenger/Zalo; 1/10 ghi chú thủ công | Khớp TV1; không coi chuyển app đã được chấp nhận. |
-| Khó khăn lớn nhất khi chốt người | 6/10 chọn đã vote nhưng không đến | Khớp E2; chỉ phản ánh lựa chọn trong mẫu. |
-| Người tổ chức: tin trôi / khó ước tính quân số | 6/6 đồng ý tin trôi; 5/6 đồng ý khó ước tính, 1/6 trung lập | Khớp E1/E2. |
-| Lệch vote/có mặt gây bất tiện chia tiền | 5/6 hoàn toàn đồng ý; 1/6 trung lập | Khớp E4. |
-| Thời gian chuỗi xác định người, tính và theo dõi tiền | 2/6: 5–10 phút; 3/6: 11–20 phút; 1/6: trên 20 phút | 4/6 trên 10 phút, khớp E4; không đo thời gian chết/chia đội hoặc thời gian thu đủ tiền. |
+| Khó khăn lớn nhất khi chốt người | 6/10 chọn đã vote nhưng không đến | Khớp FIND03; chỉ phản ánh lựa chọn trong mẫu. |
+| Người tổ chức: tin trôi / khó ước tính quân số | 6/6 đồng ý tin trôi; 5/6 đồng ý khó ước tính, 1/6 trung lập | Khớp FIND01/FIND03. |
+| Lệch vote/có mặt gây bất tiện chia tiền | 5/6 hoàn toàn đồng ý; 1/6 trung lập | Khớp FIND08. |
+| Thời gian chuỗi xác định người, tính và theo dõi tiền | 2/6: 5–10 phút; 3/6: 11–20 phút; 1/6: trên 20 phút | 4/6 trên 10 phút, khớp FIND06; không đo thời gian chết/chia đội hoặc thời gian thu đủ tiền. |
 | Tự tính tiền từ attendance | 4/6 hoàn toàn đồng ý; 1 trung lập; 1 không đồng ý | Không có đồng thuận tuyệt đối về tự động hóa. |
-| Theo dõi đã/chưa trả | 6/6 người tổ chức đồng ý | Khớp E5; chưa chứng minh tiết kiệm thời gian thực. |
-| Minh bạch khoản / QR | Mỗi câu có 13/16 đồng ý; minh bạch có 2 trung lập, 1 hoàn toàn không đồng ý; QR có 1 trung lập, 2 không đồng ý | Khớp E5/E6; giữ cả ý kiến trái chiều. |
+| Theo dõi đã/chưa trả | 6/6 người tổ chức đồng ý | Khớp FIND05; chưa chứng minh tiết kiệm thời gian thực. |
+| Minh bạch khoản / QR | Mỗi câu có 13/16 đồng ý; minh bạch có 2 trung lập, 1 hoàn toàn không đồng ý; QR có 1 trung lập, 2 không đồng ý | Khớp FIND05; giữ cả ý kiến trái chiều. |
 | Ý định dùng lịch/vote | 8/10 mọi/hầu hết trận; 1 một số trận; 1 hiếm khi | Khớp TV1; không phải adoption. |
-| Tier giúp cân bằng | Người chơi: 6/10 đồng ý, 3 trung lập, 1 hoàn toàn không đồng ý; tổ chức: 3/6 đồng ý, 1 trung lập, 2 không đồng ý | Đối chiếu [E7](14-Evidence-Register#e7) và [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); không kết luận thuật toán công bằng thực tế. |
-| Muốn admin chỉnh đội | 6/10 người chơi và 4/6 người tổ chức đồng ý | Khớp E7; người chơi còn 3 trung lập/1 phản đối, tổ chức 1 trung lập/1 phản đối. |
-| Lo ngại tiêu chí Tier không minh bạch | 3/10 người chơi | Đối chiếu [E7](14-Evidence-Register#e7). |
+| Tier giúp cân bằng | Người chơi: 6/10 đồng ý, 3 trung lập, 1 hoàn toàn không đồng ý; tổ chức: 3/6 đồng ý, 1 trung lập, 2 không đồng ý | Đối chiếu FIND04 và [§7.4](07-Evidence-Evaluation-and-Decisions#74-điều-chỉnh-tính-năng-chia-đội-theo-tier); không kết luận thuật toán công bằng thực tế. |
+| Muốn admin chỉnh đội | 6/10 người chơi và 4/6 người tổ chức đồng ý | Khớp FIND04; người chơi còn 3 trung lập/1 phản đối, tổ chức 1 trung lập/1 phản đối. |
+| Lo ngại tiêu chí Tier không minh bạch | 3/10 người chơi | Đối chiếu FIND04. |
 | Q13: thông báo / chia tiền / Tier | 14/16, 10/16, 5/16 lượt chọn; 9/16 phản hồi quá 3 lựa chọn | Số đếm khớp TV1, nhưng không hợp lệ để gọi là xếp hạng top 3. Trong 7 phản hồi tuân thủ: thông báo 6/7, chia tiền 3/7, Tier 0/7; chỉ là phân tích nhạy cảm nhỏ, không dùng để bác bỏ nhu cầu Tier. |
 | Peer feedback | 2/7 sẵn sàng sử dụng; 5/7 trung lập; 3/7 đồng ý tách tác vụ khỏi chat, 2 trung lập, 2 không đồng ý | Khớp TV1; nhóm không chơi không tương đương người dùng mục tiêu và không đủ để quy nguyên nhân khác biệt cho quan hệ với nhóm. |
 

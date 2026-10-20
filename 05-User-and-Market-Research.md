@@ -178,13 +178,10 @@ Pilot cung cấp dữ liệu vận hành ban đầu, nhưng chưa đủ xác nh�
 - **A2:** Chưa có số đo trực tiếp về thời gian và nguyên nhân.
 - **A5:** Có nhu cầu liên quan, chưa có bằng chứng kỹ thuật trong bộ khảo sát.
 
-FIND01–FIND07 giữ nguyên mã hiện có. FIND08/FIND09 tách rõ các kết quả đã được trình bày ở §5.5/§5.6, không phải đợt thu thập mới. [Bảng đối chiếu E → FIND → nhu cầu → story → feature → flow → task/issue](14-Evidence-Register) chỉ rõ nguồn/câu hỏi/dòng cho từng kết luận.
+FIND01–FIND07 giữ nguyên mã hiện có. FIND08/FIND09 tách rõ các kết quả đã được trình bày ở §5.5/§5.6, không phải đợt thu thập mới.
 
 Các quyết định sản phẩm chính thức được ghi tại [Evidence Evaluation & Product Decisions](07-Evidence-Evaluation-and-Decisions).
 
 ## Nguồn
 
-- [SURVEY-23 — snapshot khảo sát ẩn danh, từ điển câu hỏi và các dòng R01–R23](15-Survey-Anonymized-Data).
 - [Nội dung bảng hỏi ở chế độ trả lời](https://docs.google.com/forms/d/156W0eNePpj9ySMyq7op0R5h41ZngfAHkuuAT4jatQaY/viewform); không cần gửi câu trả lời để đọc bằng chứng.
-- [PILOT-SUM-01 — trích báo cáo Gói B, đội hình/số liệu được nhóm báo cáo và giới hạn xác minh](16-Pilot-Evidence).
-- [Evidence Register E1–E7 và truy vết tới issues thực tế](14-Evidence-Register).
