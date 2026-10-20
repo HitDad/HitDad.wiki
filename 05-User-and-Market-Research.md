@@ -10,7 +10,7 @@
 - [Danh mục E1–E7 và chuỗi nguồn → finding → story → feature → flow → issue](14-Evidence-Register).
 - [Bằng chứng pilot: bản trích Gói B và trạng thái dữ liệu gốc còn thiếu](16-Pilot-Evidence).
 
-Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Evidences](Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Năm ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
+Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Evidences](Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Các ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
 
 ## 5.1. Phạm vi và phương pháp
 
@@ -31,21 +31,23 @@ và tiếp cận CLB; đây là mẫu thuận tiện, không đại diện toàn
 Không mặc định 16 người chơi/người tổ chức đều thuộc CLB CSE HitDad.
 Dữ liệu khảo sát phản ánh lời kể, cảm nhận và ý định, chưa phải hành vi trên app.
 
-## 5.2. Khó khăn khi chốt danh sách người tham gia
+## 5.2. Theo dõi lịch và chốt quân số
 
-Nhóm hỏi **10 người chơi**: “Tình huống nào gây khó khăn nhất khi CLB chốt danh sách người tham gia?”. Kết quả được trình bày trong Hình 5.1.
+**Người chơi — n=10.** Có 9/10 cho biết CLB đang dùng Messenger/Zalo; 1/10 dùng ghi chú hoặc danh sách thủ công. Trong ba tháng gần đây, 8/10 kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi 1–2 lần; 2/10 chưa từng.
 
-![Khó khăn lớn nhất khi chốt danh sách người tham gia theo 10 phản hồi người chơi](https://github.com/user-attachments/assets/794cc0fe-eda4-4211-ac19-ade78fcba509)
+![Công cụ CLB đang sử dụng: 9/10 người chơi chọn Messenger/Zalo](https://github.com/user-attachments/assets/d3fef62a-5936-4cf6-a6ef-0f385aab6539)
 
-*Hình 5.1. Tình huống gây khó khăn nhất khi chốt danh sách người tham gia, nhánh người chơi (n=10). Nguồn: [ảnh kết quả khảo sát trong Evidences](Evidences).*
+*Hình 5.1a. Công cụ CLB đang sử dụng, Câu 6 của nhánh người chơi (n=10): 90% dùng Messenger/Zalo và 10% dùng ghi chú/danh sách thủ công. Nguồn: [Evidences](Evidences).*
 
-Trong mẫu, **6/10 chọn “đã vote nhưng không đến”** là khó khăn lớn nhất; 2/10 chọn thành viên quên vote; 1/10 chọn không vote nhưng vẫn đến; 1/10 cho biết CLB ít gặp các tình huống này. Ở câu hỏi riêng dành cho người tổ chức, 5/6 đồng ý biến động phản hồi và người tham gia gây khó ước tính quân số; 1/6 trung lập.
+![Số lần bỏ lỡ hoặc quên phản hồi lịch: 8/10 người chơi chọn 1–2 lần](https://raw.githubusercontent.com/HitDad/HitDad/main/docs/assets/hitdad-survey-player-missed-response.png)
 
-### Bối cảnh: công cụ tổ chức và phản hồi lịch
+*Hình 5.1b. Bỏ lỡ hoặc quên phản hồi lịch do thông tin trôi trong ba tháng gần đây, Câu 2 của nhánh người chơi (n=10): 80% chọn 1–2 lần và 20% chưa từng. Trích riêng biểu đồ Câu 2 từ [ảnh evidence gốc](https://github.com/user-attachments/assets/f5841260-b738-4a93-b6be-740535b666e9), giữ nguyên câu hỏi và số liệu.*
 
-Có 9/10 người chơi cho biết CLB đang dùng Messenger/Zalo; 1/10 dùng ghi chú hoặc danh sách thủ công. Trong ba tháng gần đây, 8/10 kể đã bỏ lỡ hoặc quên phản hồi lịch vì thông tin trôi 1–2 lần; 2/10 chưa từng. Ở nhóm người tổ chức, 6/6 đồng ý thông tin lịch/poll có thể bị trôi. Đây là kết quả từ các câu hỏi về công cụ và phản hồi lịch, tách khỏi câu hỏi chốt danh sách trong Hình 5.1.
+Trong mẫu, 6/10 chọn “đã vote nhưng không đến” là khó khăn lớn nhất; 2/10 chọn quên vote; 1/10 chọn không vote nhưng vẫn đến; 1/10 cho biết CLB ít gặp các tình huống này.
 
-**Diễn giải:** Kết quả gợi ý cần phân biệt danh sách đăng ký với người thực tế có mặt, đồng thời duy trì thông tin trận dễ theo dõi. Đây là dữ liệu tự báo cáo, chưa đo số sự kiện hoặc tác động thực tế bằng log.
+**Người tổ chức — n=6.** Có 6/6 đồng ý thông tin lịch/poll có thể bị trôi. Có 5/6 đồng ý biến động phản hồi và người tham gia gây khó chốt quân số; 1/6 trung lập.
+
+**Diễn giải:** Kết quả ghi nhận bất tiện với group chat và sự khác biệt giữa đăng ký với có mặt. Đây là tự báo cáo, chưa đo số sự kiện hoặc tác động thực tế bằng log.
 
 ## 5.3. Ý định sử dụng và nhu cầu thông tin
 
