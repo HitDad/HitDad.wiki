@@ -1,9 +1,3 @@
-# Tên nội dung: Project Direction
-
-- **Người phụ trách:** Vũ Đức Thắng
-- **Trạng thái:** Bản nháp — chờ review
-- **Issue:** [Gói A — #1](https://github.com/HitDad/HitDad/issues/1)
-
 ## 1.1. Tóm tắt dự án
 
 CSE HitDad là ứng dụng di động được đề xuất nhằm hỗ trợ chủ kèo và thành viên
