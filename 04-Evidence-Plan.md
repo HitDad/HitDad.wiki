@@ -1,9 +1,3 @@
-# Tên nội dung: Evidence Plan
-
-- **Người phụ trách:** Vũ Đức Thắng
-- **Trạng thái:** Bản nháp - chờ review
-- **Issue liên quan:** [Gói A — Issue #1](https://github.com/HitDad/HitDad/issues/1)
-
 ## 4.1. Mục tiêu và phương pháp
 
 Nhóm tập trung nghiên cứu ba giả định ưu tiên:
