@@ -1,17 +1,3 @@
-# Tên nội dung: User and Market Research
-
-- **Người phụ trách:** Nguyễn Tăng Vũ
-- **Trạng thái:** Bản nháp - chờ review
-- **Issue liên quan:** [Gói B — Issue #2](https://github.com/HitDad/HitDad/issues/2)
-
-## Bằng chứng và truy vết
-
-- [Dữ liệu khảo sát ẩn danh: 23 dòng, từ điển câu hỏi, mẫu số và lựa chọn vượt giới hạn](15-Survey-Anonymized-Data).
-- [Danh mục E1–E7 và chuỗi nguồn → finding → story → feature → flow → issue](14-Evidence-Register).
-- [Bằng chứng pilot: bản trích Gói B và trạng thái dữ liệu gốc còn thiếu](16-Pilot-Evidence).
-
-Đối chiếu ngày **19/10/2026**. `E1–E7` là nhóm bằng chứng, `FINDxx` là phát hiện; hai bộ mã không trùng thứ tự. `R01–R23` chỉ dòng khảo sát ẩn danh. Bộ bằng chứng công khai bỏ timestamp từng dòng, phản hồi mở và thông tin nhận diện. Tại lần đối chiếu 19/10/2026, nhóm chưa có ảnh/log/bản xuất pilot gốc. Tại lần kiểm tra 20/10/2026, trang [Evidences](Evidences) đã có ảnh khảo sát và ảnh pilot ghi ngày 23/9. Các ảnh khảo sát dưới đây khớp quy mô mẫu được báo cáo. Ảnh pilot chưa được dùng để xác nhận số liệu trận 14/9 ở §5.8 vì cần đối chiếu ngày và xử lý thông tin nhận diện; bản tổng hợp pilot chưa được xác minh độc lập.
-
 ## 5.1. Phạm vi và phương pháp
 
 Nhóm phân tích **23 phản hồi**, được ghi nhận từ **07/10/2026 đến
@@ -162,7 +148,6 @@ một trận, chưa đại diện toàn bộ pilot.
 - Có Tier khác danh sách gốc; cần làm rõ lịch sử điều chỉnh.
 - Thiếu timestamp và nguồn xác nhận thanh toán, nên chưa kết luận thu tiền
   nhanh hơn hoặc cập nhật tự động.
-- Cần xác nhận quy tắc làm tròn khoản đóng. [PILOT-SUM-01](16-Pilot-Evidence) công khai bản trích báo cáo ẩn danh; ảnh/log/bản xuất gốc vẫn chưa có. Tổng số trận/session giữa các tài liệu chưa thống nhất, được ghi rõ trong trang bằng chứng pilot.
 
 ### Liên hệ giả định
 
