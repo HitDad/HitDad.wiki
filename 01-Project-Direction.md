@@ -55,6 +55,3 @@ Bốn nhóm chức năng ứng viên gồm:
 3. **Hỗ trợ chia đội:** cân nhắc trình độ, vị trí thủ môn và cho phép điều chỉnh.
 4. **Chi phí và thanh toán:** tính khoản cần đóng, hỗ trợ VietQR và theo dõi
    trạng thái; tạo mã QR không đồng nghĩa với xác nhận đã nhận tiền.
-
-Đây là hướng đề xuất, chưa phải scope đã chốt. Nhóm sẽ điều chỉnh theo
-bằng chứng, sự chấp nhận của người dùng và tính khả thi trong môn học.
