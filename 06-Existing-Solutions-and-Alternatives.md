@@ -1,9 +1,3 @@
-# Tên nội dung: Existing Solutions and Alternatives
-
-- **Người phụ trách:** Phạm Xuân Vũ
-- **Trạng thái:** Đang soạn
-- **Issue liên quan:** [Gói C — Issue #3](https://github.com/HitDad/HitDad/issues/3)
-
 ## 6.1. Phạm vi so sánh
 
 Nhóm so sánh quy trình hiện tại và các công cụ liên quan để xác định
