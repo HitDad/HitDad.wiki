@@ -1,9 +1,3 @@
-# Tên nội dung: Critical Assumptions
-
-- **Người phụ trách:** Vũ Đức Thắng
-- **Trạng thái:** Bản nháp — chờ review
-- **Issue liên quan:** [Gói A — Issue #1](https://github.com/HitDad/HitDad/issues/1)
-
 ## 3.1. Danh sách giả định
 
 Nhóm đánh giá các giả định theo **tầm quan trọng nếu sai** và **độ chắc chắn
