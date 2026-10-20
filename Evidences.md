@@ -1,4 +1,4 @@
--Pilot: Trận đấu ngày 23/9
+-Pilot: Trận đấu ngày 14/9
 <img width="1060" height="898" alt="image" src="https://github.com/user-attachments/assets/0977e491-b362-426f-8411-76fd9c8ad532" />
 <img width="1066" height="600" alt="image" src="https://github.com/user-attachments/assets/9c13a0bb-733d-443e-9264-69e2920e1e74" />
 <img width="1071" height="956" alt="image" src="https://github.com/user-attachments/assets/6a998484-044e-43a8-b642-4b6e49feb5e8" />
