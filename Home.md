@@ -26,4 +26,4 @@ Nhóm: L02_Hiền và nhiều tài.
 - [GitHub Organization](https://github.com/HitDad)
 - [Repository](https://github.com/HitDad/HitDad)
 - [GitHub Project](https://github.com/orgs/HitDad/projects/1)
-- [Research Evidence: dữ liệu ẩn danh, nguồn và truy vết](14-Evidence-Register)
+- [(Evidence)](https://github.com/HitDad/HitDad/wiki/Evidences)
