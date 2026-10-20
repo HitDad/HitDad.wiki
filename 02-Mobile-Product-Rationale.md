@@ -1,9 +1,3 @@
-# Tên nội dung: Mobile Product Rationale
-
-- **Người phụ trách:** Phạm Xuân Vũ
-- **Trạng thái:** Bản nháp — chờ review
-- **Issue liên quan:** [Gói C — Issue #3](https://github.com/HitDad/HitDad/issues/3)
-
 ### 2.1. Phân tích tác vụ và bối cảnh sử dụng (Tasks & Context)
 
 - **Bối cảnh di chuyển và tương tác tức thời:** Chủ kèo và thành viên CLB
