@@ -1,10 +1,7 @@
 # Assignment 2 — Cập nhật GitHub Wiki, Usability Testing & Khai báo AI
-
-> Tài liệu tổng hợp toàn bộ nội dung cần cập nhật lên **[GitHub Wiki](https://github.com/HitDad/HitDad/wiki)** và **[GitHub Project](https://github.com/orgs/HitDad/projects/1)** để đáp ứng đầy đủ **Mục 3.1**, **Mục 3.5**, **Mục 5** và **Mục 6** của đề **Assignment 2 (CO3043)**.
-
 ---
 
-## Phần 1 · Product Refinement & MVP Alignment (Mục 3.1)
+## Phần 1 · Product Refinement & MVP Alignment
 
 ### 1.1. Rà soát bài toán, đối tượng mục tiêu & UVP
 - **Problem Statement:** Các câu lạc bộ bóng đá nội bộ (~30–38 thành viên) gặp tình trạng rời rạc xuyên suốt ba giai đoạn trận đấu:
