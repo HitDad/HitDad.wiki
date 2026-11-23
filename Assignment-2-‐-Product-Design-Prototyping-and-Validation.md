@@ -110,7 +110,9 @@ flowchart LR
   - Nối đầy đủ dây tương tác Prototype cho cả luồng `02f-1 → 02f-2 → 02f-err → 02f-3`.
 - **Kết quả sau chỉnh sửa:** Sau khi bổ sung và trình bày lại, cả `P01` và `P02` đều xác nhận luồng tự check-in và xử lý sự cố mạng đã đúng với kỳ vọng sử dụng thực tế tại sân.
 
-> *(Gợi ý khi dán lên GitHub Wiki: kéo thả 3 ảnh `02f2-mo-checkin.png`, `02f3-da-checkin.png`, `02f-err-offline.png` từ thư mục `landing-page/assets/` ngay bên dưới mục này để làm bằng chứng hình ảnh trực quan).*
+![02f-2 Đang mở Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f2-mo-checkin.png)
+![02f-3 Đã Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f3-da-checkin.png)
+![02f-err Lỗi mạng tại sân](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f-err-offline.png)
 
 #### 2. Các cải tiến hoàn thiện trạng thái hệ thống khác (`00a-err`, `09b`)
 - **Xác thực đăng nhập (`00a-err`):** Bổ sung trạng thái nhập sai mật khẩu với viền đỏ ở ô nhập và thông báo số lần thử còn lại.
