@@ -2,7 +2,7 @@
 
 # CSE HitDad — Course Project Wiki
 
-Dự án môn **Phát triển ứng dụng di động (CO3043)** — Nhóm **L02_Hiền và nhiều tài**.
+Bài tập lớn môn **Phát triển ứng dụng cho thiết bị di động (CO3043)** — Nhóm **L02_Hiền và nhiều tài**.
 
 ---
 
