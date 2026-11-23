@@ -10,8 +10,8 @@ Dự án môn **Phát triển ứng dụng di động (CO3043)** — Nhóm **L02
 
 - **[Assignment 2 — Tổng hợp Thiết kế, Kiểm thử & Cải tiến](Assignment-2-Product-Design-Prototyping-and-Validation)** *(MVP Refinement, User Flows cập nhật, Usability Testing P01–P03, Design Iterations & AI Disclosure)*
 - **Figma Design & Interactive Prototype:** [Figma-HitDad](https://www.figma.com/design/fGXYmJMlxPStGfv1ouUuDe/Figma-HitDad--Copy-?node-id=1-273) · [Interactive Prototype](https://www.figma.com/proto/fGXYmJMlxPStGfv1ouUuDe/Figma-HitDad--Copy-?node-id=1-273&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A274)
-- **Behance Product Design Case Study:** `[Điền URL Behance sau khi Publish]`
-- **Product Landing Page:** `[Điền URL Landing Page sau khi Deploy]`
+- **Behance Product Design Case Study:** [CSE HitDad — Behance Case Study](https://www.behance.net/gallery/258893173/CSE-HitDad-Mobile-App-for-Football-Club-Coordination)
+- **Product Landing Page:** [CSE HitDad — Product Landing Page](https://cse-hitdad.vercel.app)
 
 ---
 
