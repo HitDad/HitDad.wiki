@@ -110,9 +110,10 @@ flowchart LR
   - Nối đầy đủ dây tương tác Prototype cho cả luồng `02f-1 → 02f-2 → 02f-err → 02f-3`.
 - **Kết quả sau chỉnh sửa:** Sau khi bổ sung và trình bày lại, cả `P01` và `P02` đều xác nhận luồng tự check-in và xử lý sự cố mạng đã đúng với kỳ vọng sử dụng thực tế tại sân.
 
-![02f-2 Đang mở Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f2-mo-checkin.png)
-![02f-3 Đã Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f3-da-checkin.png)
-![02f-err Lỗi mạng tại sân](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f-err-offline.png)
+| Before (Bản test `P01–P02`) | After 1 · Mở Check-in (`02f-2`) | After 2 · Đã Check-in & Hoàn tác (`02f-3`) | After 3 · Khôi phục mất mạng (`02f-err`) |
+| :---: | :---: | :---: | :---: |
+| ![Before - Chưa mở Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f1-before-checkin-locked.png) | ![After - Đang mở Check-in](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f2-mo-checkin.png) | ![After - Đã Check-in và Hoàn tác](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f3-da-checkin.png) | ![After - Khôi phục lỗi mạng 4G](https://raw.githubusercontent.com/HitDad/HitDad/main/landing-page/assets/02f-err-offline.png) |
+| Nút `Check-in tại sân` bị khóa (*"Mở check-in lúc 18:00"*), chưa có đường đi tiếp và chưa có xử lý sự cố mạng. | Kích hoạt nút chính `#1546C8` `Check-in tại sân` ở vùng ngón cái. | Ghi nhận giờ check-in (`18:22`) kèm liên kết `Check-in nhầm? Hoàn tác`. | Lưu tạm dữ liệu khi mất mạng 4G ngoài sân và cho bấm `Thử lại ngay`. |
 
 #### 2. Các cải tiến hoàn thiện trạng thái hệ thống khác (`00a-err`, `09b`)
 - **Xác thực đăng nhập (`00a-err`):** Bổ sung trạng thái nhập sai mật khẩu với viền đỏ ở ô nhập và thông báo số lần thử còn lại.
