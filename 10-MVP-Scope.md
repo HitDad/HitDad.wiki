@@ -2,6 +2,8 @@
 
 [Impact–Effort Matrix](09-Impact-Effort-Matrix) · [MVP Scope](10-MVP-Scope) · [User Stories](11-User-Stories) · [Critical User Flows](12-Critical-User-Flows) · [Project Plan](13-Project-Plan)
 
+> **Cập nhật ở Assignment 2:** Xem bảng đối chiếu chi tiết `F1–F6` ↔ màn hình Figma và giải trình thay đổi phạm vi tại [Assignment 2 — Product Design, Prototyping & Validation](Assignment-2-Product-Design-Prototyping-and-Validation).
+
 ### 10.1. Mục tiêu và phạm vi
 
 MVP phục vụ **CLB CSE HitDad khoảng 30 thành viên** theo tài liệu TV1, với hai vai trò: người tổ chức có quyền admin và thành viên. Hành trình giá trị là **biết lịch → phản hồi → xác nhận có mặt → chia đội → chia tiền → theo dõi xác nhận thanh toán**. Messenger/Zalo tiếp tục phục vụ trò chuyện.
