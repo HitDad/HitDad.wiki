@@ -2,6 +2,8 @@
 
 [Impact–Effort Matrix](09-Impact-Effort-Matrix) · [MVP Scope](10-MVP-Scope) · [User Stories](11-User-Stories) · [Critical User Flows](12-Critical-User-Flows) · [Project Plan](13-Project-Plan)
 
+> **Cập nhật ở Assignment 2:** Xem sơ đồ luồng tương tác chi tiết đồng bộ với Figma Prototype (gồm bản nháp chia đội, tự Check-in + Hoàn tác và khôi phục lỗi mạng) tại [Assignment 2 — Product Design, Prototyping & Validation](Assignment-2-Product-Design-Prototyping-and-Validation).
+
 Ba luồng mô tả hành vi của mobile MVP theo phạm vi F1–F6 và quyết định tại [Mục 7 — Đánh giá bằng chứng và quyết định](07-Evidence-Evaluation-and-Decisions). Đăng nhập và kiểm tra quyền là tiền điều kiện; khi lưu thất bại, hệ thống giữ trạng thái trước đó, báo lỗi và cho thử lại.
 
 ### UF1 — Trước trận: lịch, thông báo và JOIN/LEAVE
